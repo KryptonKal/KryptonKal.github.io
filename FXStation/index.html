@@ -1,0 +1,1492 @@
+<!doctype html>
+<html lang="en" class="style-preview" data-look="optical">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FX Station</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;550;600&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;family=Instrument+Sans:wght@400;500;600;700&amp;display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0a0d12;--panel:#101720;--ink:#f2f5f8;--muted:#aab8c8;--line:#283641;--cyan:#8bf0f3;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}button,input{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}a:hover{color:var(--cyan)}:focus-visible{outline:2px solid var(--cyan);outline-offset:4px}.wrap{width:min(1320px,calc(100% - 96px));margin:auto}header{position:sticky;top:0;z-index:2;background:#0a0d12f5;border-bottom:1px solid var(--line)}header .wrap{display:flex;justify-content:space-between;align-items:center;min-height:68px;gap:20px}.brand{font-weight:850;letter-spacing:.13em;white-space:nowrap}.brand span{color:var(--cyan);margin-right:.5em}nav{display:flex;gap:clamp(14px,3vw,42px);flex-wrap:wrap;font-size:.9rem;color:#d2dce7}.hero{min-height:clamp(580px,75vh,770px);position:relative;isolation:isolate;display:flex;align-items:center;overflow:hidden;background:radial-gradient(ellipse at 74% 40%,#294455,#0b131c 70%);border-bottom:1px solid var(--line)}.hero > img{position:absolute;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:70% 48%;inset:0}.hero:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#080c12 1%,#080c12e8 22%,#080c1245 68%,#080c1210),linear-gradient(0deg,#080c12,transparent 34%)}.hero .wrap{padding:60px 0 90px}.over{font:600 .86rem var(--mono);text-transform:uppercase;letter-spacing:.12em;color:var(--cyan);margin:0 0 14px}.hero h1{font-size:clamp(70px,12vw,176px);line-height:.78;letter-spacing:-.075em;margin:23px 0 28px;font-weight:850}.hero h1 span{display:block}.hero p:not(.over){max-width:380px;color:#d1dce6;font-size:1.08rem}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.button{display:inline-flex;align-items:center;justify-content:center;background:transparent;border:1px solid #617280;color:var(--ink);padding:10px 16px;font-weight:680;font-size:.9rem}.primary{background:var(--cyan);border-color:var(--cyan);color:#061316}.primary:hover{background:#baf8fb;color:#061316}.hero-credit{position:absolute;right:4%;bottom:22px;color:#e1eaf3;font:.8rem var(--mono);text-align:right}.section{padding:clamp(56px,8vw,112px) 0;border-bottom:1px solid var(--line)}h2{font-size:clamp(36px,6vw,78px);letter-spacing:-.07em;line-height:1;margin:0 0 18px}h3{line-height:1.18}.intro{color:var(--muted);max-width:60ch;margin:0}.section-top{display:flex;align-items:end;justify-content:space-between;gap:22px;margin-bottom:30px;flex-wrap:wrap}.filters{display:flex;gap:7px;flex-wrap:wrap}.filters button,.gallery-controls button{padding:8px 12px;border:1px solid var(--line);background:#101720;color:var(--ink);font-size:.88rem}.filters button[aria-pressed=true]{border-color:var(--cyan);color:var(--cyan)}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.card{text-align:left;padding:0;background:var(--panel);color:var(--ink);border:1px solid var(--line);display:flex;flex-direction:column;min-width:0}.card:hover{border-color:var(--cyan)}.card img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#162431}.card .info{display:block;padding:15px 18px 19px}.card .name{display:block;font-weight:750;font-size:1.16rem;line-height:1.25;margin-top:5px}.meta{color:var(--cyan);font:.8rem var(--mono);letter-spacing:.035em}.split{display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(24px,6vw,85px)}.split p{color:var(--muted)}.awards{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);margin:0}.awards div{padding:14px;background:var(--panel)}.awards dt{font-weight:760}.awards dd{margin:3px 0 0;color:var(--muted);font-size:.9rem}.credit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.credit-group{border:1px solid var(--line);background:var(--panel);padding:16px 20px}.credit-group summary{cursor:pointer;font-weight:750}.credit-group ul{padding-left:19px;color:#c6d2df}.credit-group li{margin:6px 0}.search{display:grid;gap:5px;font-size:.9rem}.search input{width:min(310px,80vw);padding:9px 12px;background:var(--panel);border:1px solid #617280;color:var(--ink)}.notes{display:flex;gap:12px 22px;flex-wrap:wrap}.notes a,footer a,.original{color:var(--cyan);text-decoration:underline;text-underline-offset:4px}footer{padding:25px 0;color:var(--muted);font-size:.9rem}footer .wrap{display:flex;gap:14px;justify-content:space-between;flex-wrap:wrap}dialog{padding:0;width:min(960px,calc(100% - 30px));max-height:92vh;border:1px solid #617280;color:var(--ink);background:var(--panel)}dialog::backdrop{background:#06080deb}dialog img{display:block;width:100%;height:min(50vh,510px);object-fit:contain;background:#070a0f}dialog .detail{padding:18px 23px 24px}dialog h2{font-size:clamp(29px,5vw,52px)}.gallery-controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}.gallery-controls form{margin-left:auto}.gallery-controls button:disabled{opacity:.45;cursor:default}.detail p{color:#c6d2df}[hidden]{display:none!important}
+@media(max-width:800px){.wrap{width:calc(100% - 40px)}.grid,.credit-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.split{grid-template-columns:1fr}.hero{min-height:565px}}
+@media(max-width:500px){header .wrap{align-items:flex-start;flex-direction:column;gap:6px;padding:10px 0}nav{gap:13px}.wrap{width:calc(100% - 32px)}.grid{grid-template-columns:1fr}.credit-grid{grid-template-columns:1fr}.hero{min-height:530px}.hero:after{background:linear-gradient(0deg,#080c12 5%,#080c12c0 48%,#080c1220 100%)}.hero > img{object-position:62% center}.hero h1{font-size:clamp(68px,19vw,100px)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Rounded surfaces and restrained sci-fi instrumentation. */
+:root {
+  --bg: #050f1b;
+  --panel: #091b2b;
+  --line: #234a61;
+  --cyan: #a4f6ee;
+  --electric-blue: #59d9ff;
+  --radius: 24px;
+}
+html { scroll-padding-top: 115px; }
+body {
+  background: radial-gradient(ellipse at 85% 0%, #0c3651 0, transparent 45rem), var(--bg);
+}
+header {
+  top: 12px;
+  width: min(1320px, calc(100% - 96px));
+  margin: 12px auto 0;
+  border: 1px solid #285a74;
+  border-radius: 999px;
+  background: #091b2bed;
+  backdrop-filter: blur(18px);
+  box-shadow: 0 8px 26px #05061066;
+}
+header .wrap { width: auto; min-height: 58px; padding: 0 10px 0 22px; }
+.brand { display: inline-flex; align-items: center; }
+.brand span {
+  display: inline-grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  margin-right: 10px;
+  border: 1px solid #a4f6ee60;
+  border-radius: 50%;
+  background: #a4f6ee14;
+}
+nav { gap: 3px; }
+nav a { padding: 8px 14px; border-radius: 999px; }
+nav a:hover { background: #a4f6ee14; }
+.hero {
+  width: min(1320px, calc(100% - 96px));
+  min-height: clamp(525px, 73vh, 735px);
+  margin: 18px auto 0;
+  border: 1px solid #367795;
+  border-radius: 34px;
+  box-shadow: 0 0 42px #1aa8ff1a;
+}
+.hero .wrap { width: calc(100% - clamp(48px, 10vw, 150px)); }
+.hero > img { object-position: 67% 46%; }
+.hero::after {
+  background: linear-gradient(90deg, #04111e 0%, #04111ed9 26%, #07304731 70%, #0820331e),
+              linear-gradient(0deg, #051320df, transparent 35%);
+}
+.hero h1 {
+  font-size: clamp(66px, 9.2vw, 138px);
+  line-height: .84;
+  letter-spacing: -.075em;
+}
+.hero h1 span { color: #c8f3ff; }
+.hero .over { color: #befff5; }
+.hero-credit {
+  bottom: 20px;
+  right: 20px;
+  padding: 8px 12px;
+  border: 1px solid #73caff54;
+  border-radius: 999px;
+  background: #0a2235df;
+}
+.hero-frame {
+  pointer-events: none;
+  position: absolute;
+  inset: 12px;
+  border: 1px solid #5bdcff26;
+  border-radius: 24px;
+}
+.hero-frame::before, .hero-frame::after {
+  content: "";
+  position: absolute;
+  right: 16px;
+  top: 16px;
+  border: 1px solid #5bdcff90;
+  border-radius: 11px;
+  width: 40px;
+  height: 23px;
+  border-left: 0;
+  border-bottom: 0;
+}
+.hero-frame::after {
+  top: 23px;
+  right: 23px;
+  width: 21px;
+  height: 13px;
+}
+.button, .filters button, .gallery-controls button, .search input { border-radius: 999px; }
+.button { padding-inline: 19px; background: #0a2237c9; }
+.primary, .primary:hover {
+  background: linear-gradient(120deg, #b5fff0, #50c4ff);
+  border-color: transparent;
+  color: #041523;
+}
+.primary:hover { box-shadow: 0 0 24px #a4f6ee55; }
+.filters {
+  padding: 5px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: #091b2b;
+}
+.filters button { background: transparent; border-color: transparent; }
+.filters button[aria-pressed=true] { background: #2db5f826; border-color: #2db5f870; color: #d8f8ff; }
+.card, .credit-group, .awards, dialog { border-radius: var(--radius); }
+.card {
+  padding: 8px;
+  background: linear-gradient(155deg, #10344a, var(--panel) 62%);
+  transition: transform .2s ease, border-color .2s ease, box-shadow .2s ease;
+}
+.card:hover, .card:focus-visible { border-color: var(--electric-blue); box-shadow: 0 8px 28px #1aa8ff24; }
+.card img { border-radius: 16px; }
+.card .info { padding: 13px 12px 12px; }
+.card .meta { color: #7edfff; }
+.credit-grid { align-items: start; }
+.credit-group { padding: 18px 21px; }
+.credit-group[open] { border-color: #3284a5; }
+.awards {
+  gap: 8px;
+  padding: 8px;
+  background: #0c253b;
+}
+.awards div { border: 1px solid #234a61; border-radius: 16px; }
+dialog {
+  width: min(752px, calc(100% - 24px));
+  padding: 9px;
+  border-color: #3b91b3;
+  box-shadow: 0 0 55px #1aa8ff35;
+}
+dialog img { border-radius: 16px; }
+.gallery-controls { color: #a6e9ff; font-family: var(--mono); }
+.gallery-controls button { font-family: system-ui, sans-serif; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .card:hover { transform: translateY(-4px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .card { transition: none; }
+}
+@media (max-width: 800px) {
+  header, .hero { width: calc(100% - 40px); }
+}
+@media (max-width: 560px) {
+  html { scroll-padding-top: 125px; }
+  header, .hero { width: calc(100% - 24px); }
+  header { border-radius: 22px; top: 6px; margin-top: 6px; }
+  header .wrap { flex-direction: column; align-items: flex-start; gap: 3px; padding: 8px 11px; }
+  nav a { padding: 5px 7px; }
+  .hero { border-radius: 26px; margin-top: 10px; }
+  .hero .wrap { width: calc(100% - 42px); padding-top: 118px; }
+  .hero h1 { font-size: clamp(49px, 14.3vw, 80px); }
+  .hero::after { background: linear-gradient(0deg, #051320 10%, #051320ad 56%, #08203322 100%); }
+  .hero-frame { inset: 8px; border-radius: 18px; }
+  .hero-credit { right: 13px; bottom: 13px; font-size: .72rem; }
+  .filters { border-radius: 20px; }
+  .filters button { padding-inline: 9px; }
+}
+
+/* Brighter accents sit around the artwork and controls. */
+header {
+  border-color: #398db6;
+  box-shadow: 0 12px 36px #040b15cc, 0 0 24px #15b7ff45, inset 0 1px #b9f5ff40;
+}
+nav a { transition: background .2s, box-shadow .2s; }
+nav a:hover, nav a:focus-visible { background: #1baeff42; box-shadow: 0 0 16px #15b7ff55; }
+.hero {
+  border-color: #48cdf8;
+  box-shadow: 0 0 36px #199cff4a, 0 0 75px #61e7ff22;
+}
+.hero h1 span {
+  color: transparent;
+  background: linear-gradient(115deg, #effdff 6%, #81eeff 51%, #66f0ff 92%);
+  background-clip: text;
+  width: fit-content;
+}
+.hero-frame { border-color: #30bff060; }
+.hero-frame::before, .hero-frame::after {
+  top: 10px;
+  right: 10px;
+  width: 58px;
+  height: 34px;
+  border-width: 2px;
+  border-color: #6ee7ff;
+  filter: drop-shadow(0 0 6px #1db9ff);
+}
+.hero-frame::after { top: 18px; right: 18px; width: 33px; height: 18px; border-color: #7df8ff; }
+.hero-frame i {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  width: 58px;
+  height: 34px;
+  border: 2px solid #7df8ff;
+  border-top: 0;
+  border-right: 0;
+  border-radius: 11px;
+  filter: drop-shadow(0 0 6px #71f6ff);
+}
+.primary, .primary:hover {
+  background: linear-gradient(108deg, #56ffe2 4%, #62d8ff 54%, #339dff 100%);
+  box-shadow: 0 0 24px #7cf3ff60;
+}
+.primary:hover { box-shadow: 0 0 34px #31cbffb0; }
+.card { position: relative; isolation: isolate; }
+.card::after {
+  content: "";
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 25px;
+  height: 18px;
+  border: 2px solid #8deaff;
+  border-left: 0;
+  border-bottom: 0;
+  border-radius: 7px;
+  filter: drop-shadow(0 0 5px #26c1ff);
+  pointer-events: none;
+}
+.card img { transition: filter .24s ease; }
+.card:hover, .card:focus-visible {
+  border-color: #7beaff;
+  background: linear-gradient(145deg, #125572, #0b2b45 64%, #0a1e30);
+  box-shadow: 0 16px 28px #03040cbf, 0 0 24px #1aa8ff6e;
+}
+.card:hover img, .card:focus-visible img { filter: brightness(1.17) saturate(1.16); }
+.card:hover::after, .card:focus-visible::after { border-color: #7df8ff; }
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .card:hover { transform: translateY(-8px) scale(1.012); z-index: 1; }
+}
+.gallery-stage { position: relative; }
+.gallery-stage > img { height: clamp(180px, 45vh, 520px); }
+.stage-button {
+  position: absolute;
+  top: 50%;
+  translate: 0 -50%;
+  width: 42px;
+  height: 42px;
+  border: 1px solid #6ce5ffb0;
+  border-radius: 50%;
+  background: #0c2439e8;
+  color: #fff;
+  font-size: 1.55rem;
+  line-height: 1;
+}
+.stage-button:disabled { opacity: .35; cursor: default; }
+#previous { left: 12px; }
+#next { right: 12px; }
+.filmstrip { display: flex; gap: 8px; overflow-x: auto; padding: 7px 5px; }
+.filmstrip button {
+  flex: 0 0 clamp(72px, 14vw, 113px);
+  padding: 3px;
+  border: 1px solid #317999;
+  border-radius: 12px;
+  background: #0b2235;
+}
+.filmstrip button[aria-pressed=true] {
+  border-color: #7df8ff;
+  box-shadow: inset 0 0 12px #7df8ff69;
+}
+.filmstrip img { height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; }
+.gallery-controls { margin-bottom: 9px; }
+@media (prefers-reduced-motion: no-preference) {
+  .gallery-stage > img { animation: frame-in .24s ease-out; }
+  @keyframes frame-in { from { opacity: .55; } to { opacity: 1; } }
+}
+@media (prefers-reduced-motion: reduce) {
+  nav a, .card img { transition: none; }
+}
+/* Carry the gallery controls' blue glow across interactive controls. */
+:is(.button, .hero-credit, .filters button, nav a, .gallery-controls button, .stage-button, .filmstrip button, .credit-group summary) {
+  transition: background-color .22s ease, box-shadow .22s ease, border-color .22s ease, color .22s ease;
+}
+:is(.button, .hero-credit, .filters button, nav a, .gallery-controls button, .stage-button, .filmstrip button, .credit-group summary):not(:disabled):is(:hover, :focus-visible) {
+  background-color: #145575;
+  border-color: #6ce5ff;
+  box-shadow: 0 0 18px #21c6ff91;
+  color: #fff;
+}
+.button.primary:is(:hover, :focus-visible) {
+  background: linear-gradient(108deg, #56ffe2 4%, #62d8ff 54%, #339dff 100%);
+  color: #041523;
+}
+.card:is(:hover, :focus-visible) {
+  box-shadow: 0 16px 28px #03040cbf, 0 0 18px #21c6ff91;
+}
+.credit-group summary { border-radius: 8px; }
+@media (prefers-reduced-motion: reduce) {
+  :is(.button, .hero-credit, .filters button, nav a, .gallery-controls button, .stage-button, .filmstrip button, .credit-group summary) {
+    transition: none;
+  }
+}
+:root { --bg:#101820; --panel:#202c36; --line:#4a5b67; --cyan:#8cf3ff; }
+body {
+  background: radial-gradient(ellipse at 72% 7%, #51606d 0, #26333f 32rem, #101820 72rem);
+}
+header { background:#202a34ee; border-color:#708491; box-shadow:0 12px 32px #06101988; }
+.hero {
+  display:grid; grid-template-columns:1fr 1fr; gap:24px; padding:clamp(24px,5vw,74px);
+  background:linear-gradient(125deg,#202b35,#3c4c58 64%,#18232d);
+  min-height:540px; border-color:#748b9b;
+}
+.hero::after { background:none; }
+.hero .wrap { width:100%; padding:0; margin:auto 0; }
+.hero h1 { font-size:clamp(62px,8vw,122px); }
+.hero-frame { border-color:#b2ced239; }
+.selector { display:grid; gap:8px; min-width:0; align-self:center; }
+.disc-stage { --disc-left:-54px; position:relative; isolation:isolate; }
+#hero-terrain {
+  position:absolute;
+  inset:auto -30.5% 12% auto;
+  width:185%;
+  height:42%;
+  z-index:-1;
+  pointer-events:none;
+  mask-image:linear-gradient(90deg, transparent, #000 15%, #000 83%, transparent);
+}
+.hero-orbit {
+  position:relative;
+  left:var(--disc-left);
+  aspect-ratio:1;
+}
+.hero-orbit::before {
+  content:"";
+  position:absolute;
+  inset:70% 9% 13%;
+  border-radius:50%;
+  background:radial-gradient(ellipse, #050b14db 0%, #050b1480 44%, transparent 74%);
+  filter:blur(12px);
+  pointer-events:none;
+}
+.hero-orbit video {
+  position:relative;
+  display:block;
+  width:100%;
+  height:100%;
+  pointer-events:none;
+  mask-image:radial-gradient(ellipse 67% 57% at 50% 50%, #000 73%, transparent 100%);
+}
+
+.hero-orbit .orbit-matte {
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  pointer-events:none;
+  mask-image:radial-gradient(ellipse 67% 57% at 50% 50%, #000 73%, transparent 100%);
+}
+.hero-orbit video.orbit-decoder { opacity:0; }
+.hero-orbit-caption {
+  position:absolute;
+  left:50%;
+  top:51.1%;
+  translate:-50% -50%;
+  color:#f3fbff;
+  font:500 clamp(11px, 1.45vw, 18px) Orbitron, "Geist", system-ui, sans-serif;
+  letter-spacing:.055em;
+  text-shadow:0 1px 3px #081320, 0 0 6px #081320b0;
+  -webkit-text-stroke:.35px #122638;
+  paint-order:stroke fill;
+  pointer-events:none;
+}
+.gallery-disc { position:absolute; inset:0; pointer-events:none; }
+.disc-slice {
+  position:absolute;
+  inset:0;
+  border:0;
+  padding:0;
+  background:transparent;
+  pointer-events:auto;
+}
+.disc-slice:is(:hover, :focus-visible) { background:#9deaff28; }
+.disc-slice:focus-visible { background:#9deaff46; }
+.disc-center-shield {
+  position:absolute;
+  inset:31.42%;
+  border-radius:50%;
+  pointer-events:auto;
+}
+@media (max-width: 560px) {
+  .disc-stage { --disc-left:-18px; }
+  #hero-terrain { right:-36.5%; }
+}
+.hero-gallery-panel {
+  min-width:0;
+  padding:12px 15px 10px;
+  border:1px solid #516776;
+  border-radius:var(--ui-radius, 7px);
+  background:linear-gradient(155deg,#304553 0%,#243643 45%,#1b2b38 100%);
+}
+.hero-gallery-heading {
+  margin:0 0 5px;
+  color:#d5e7f0;
+  font:600 .875rem var(--ui-font, system-ui);
+  letter-spacing:.025em;
+}
+.hero-gallery {
+  min-height:44px;
+  max-height:138px;
+  overflow:auto;
+  margin:0;
+  padding:0 6px 0 0;
+  list-style:none;
+  scrollbar-width:thin;
+  scrollbar-color:#718b9d66 transparent;
+}
+.hero-gallery li {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  min-height:32px;
+  padding:4px 0;
+  border-top:1px solid #a1c5dc21;
+}
+.hero-gallery .button { padding:5px 10px; text-align:left; }
+.gallery-placeholder { color:#bbcbd6; font-size:.85rem; }
+.gallery-placeholder small { white-space:nowrap; }
+.grid { gap: 18px; }
+.card, .card:hover, .card:focus-visible {
+  padding: 0;
+  overflow: hidden;
+  background: #202c36;
+  transform: none;
+  box-shadow: none;
+  transition: border-color .2s ease;
+}
+.card, .card:hover, .card:focus-visible { border-radius: 8px; }
+.card img { border-radius: 8px 8px 0 0; transition: opacity .24s ease; }
+@media (prefers-reduced-motion: no-preference) {
+  .card:is(:hover, :focus-visible) img { animation: frame-in .24s ease-out; }
+}
+.card:hover img, .card:focus-visible img { filter: none; }
+.card::after { display: none; }
+.credit-group, .awards, .awards div, dialog { background:#202c36; border-color:#526874; }
+.hero .hero-action-grid {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,max-content));
+  gap:8px 12px;
+}
+.hero-action-grid :is(#hero-orbit-toggle,#ambience-toggle) {
+  font-size:.875rem;
+  padding:6px 10px;
+}
+.hero-control-status { color:#c8d5e0; font-size:.9rem; }
+@media(max-width:800px) {
+  .hero { grid-template-columns:1fr; gap:32px; padding:38px 28px; }
+  .selector { width:min(100%,500px); justify-self:center; }
+}
+@media(max-width:560px) {
+  .hero { padding:30px 20px; }
+  .hero h1 { font-size:clamp(54px,14vw,76px); }
+}
+/* Steel-blue surfaces with brighter edges on interactive controls. */
+.awards div, .credit-group summary {
+  background: linear-gradient(145deg, #2b3b47, #23323e 64%, #202e39);
+  border-color: #475e6d;
+  box-shadow: inset 0 1px #c2edff12;
+}
+.awards div {
+  background: linear-gradient(150deg, #222f3a, #17232c 62%, #111b24);
+  border-color: #3b4f5d;
+}
+.credit-group { padding: 0; background: transparent; border: 0; }
+.credit-group summary {
+  padding: 14px 16px;
+  border: 1px solid #475e6d;
+  border-radius: 16px;
+}
+.credit-group summary:not(:disabled):is(:hover, :focus-visible) {
+  background: linear-gradient(145deg, #334b5b, #293e4d 62%, #243543);
+  border-color: #698493;
+  box-shadow: inset 0 1px #c2edff1c;
+}
+.credit-group ul { margin: 12px 16px 16px; }
+.credit-count {
+  display: inline-block;
+  margin-inline-start: .6em;
+  color: #a9c4d1;
+  font-size: .85rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.credit-group[open] .credit-count { display: none; }
+.awards dd { color: #c8d5e0; }
+:is(.button:not(.primary), .hero-credit, .filters button, .gallery-controls button, .stage-button, .filmstrip button) {
+  background-image: linear-gradient(155deg, #355a72, #192d41 62%, #132230);
+}
+:is(.button:not(.primary), .hero-credit, .filters button, .gallery-controls button, .stage-button, .filmstrip button):not(:disabled):is(:hover, :focus-visible) {
+  background-image: linear-gradient(155deg, #376e87, #205577 62%, #172e46);
+}
+:is(.filters, .filmstrip) button[aria-pressed=true] {
+  background-image: linear-gradient(125deg, #a2fbff, #5ed2fa 52%, #7bb9ff);
+  border-color: #a2eaff;
+  color: #071b27;
+}
+:is(.filters, .filmstrip) button[aria-pressed=true]:is(:hover, :focus-visible) {
+  background-image: linear-gradient(125deg, #c1ffff, #7ce7ff 52%, #8ec9ff);
+  color: #071b27;
+}
+
+/* Text controls use color and an underline to show interaction. */
+:is(.button, header nav a, .filters button, .gallery-controls button),
+:is(.button, header nav a, .filters button, .gallery-controls button):not(:disabled):is(:hover, :focus-visible),
+.button.primary:is(:hover, :focus-visible),
+.filters button[aria-pressed=true]:is(:hover, :focus-visible),
+.filters button[aria-pressed=true] {
+  border-color: transparent;
+  border-radius: 8px;
+  background: transparent;
+  box-shadow: none;
+  color: var(--ink);
+}
+:is(.button, header nav a, .filters button, .gallery-controls button):not(:disabled):is(:hover, :focus-visible),
+.button.primary:is(:hover, :focus-visible),
+.filters button[aria-pressed=true] {
+  color: #8aebff;
+  text-decoration: underline;
+  text-underline-offset: .3em;
+}
+.filters { border: 0; border-radius: 0; background: transparent; }
+.hero-gallery .button {
+  padding: 5px 0;
+  justify-content: flex-start;
+  border: 0;
+}
+@media (prefers-reduced-motion: no-preference) {
+  :is(.button, header nav a, .filters button, .gallery-controls button) {
+    transition: color .24s ease-out;
+  }
+}
+/* Controls use immediate feedback. Hero motion comes from the Blender render. */
+*, *::before, *::after {
+  animation:none !important;
+  transition:none !important;
+  scroll-behavior:auto !important;
+}
+/* Shared controls for all three typography directions. */
+:root {
+  --ui-font:"Instrument Sans", system-ui, sans-serif;
+  --display-font:"Geist", system-ui, sans-serif;
+  --label-font:"IBM Plex Mono", monospace;
+  --ui-accent:#98eafa;
+  --ui-line:#567585;
+  --ui-face:#203543;
+  --ui-hover:#294b5d;
+  --ui-radius:6px;
+}
+body { font-family:var(--ui-font); }
+header { border-radius:12px; }
+header .brand { font-family:var(--display-font); }
+.hero h1, .section h2, .detail h2 {
+  font-family:var(--display-font);
+  letter-spacing:-.065em;
+}
+.over, .meta { font-family:var(--label-font); }
+.hero .over { color:var(--ui-accent); }
+.credit-count { color:var(--ui-accent); }
+.credit-group summary, .awards div, .card, .card img, .search input { border-radius:var(--ui-radius); }
+
+.style-preview :is(.button, header nav a, .filters button, .gallery-controls button, .stage-button) {
+  border:1px solid var(--ui-line) !important;
+  border-radius:var(--ui-radius) !important;
+  background:var(--ui-face) !important;
+  box-shadow:none !important;
+  color:#e8f5fb !important;
+  font-family:var(--control-font, var(--ui-font));
+  font-weight:var(--control-weight, 650);
+  letter-spacing:var(--control-tracking, .015em);
+  text-decoration:none !important;
+}
+.style-preview :is(.button, header nav a, .filters button, .gallery-controls button, .stage-button):not(:disabled):is(:hover,:focus-visible) {
+  background:var(--ui-hover) !important;
+  border-color:var(--ui-accent) !important;
+  color:var(--ui-accent) !important;
+}
+.style-preview .button.primary,
+.style-preview .filters button[aria-pressed=true] {
+  color:#10212b !important;
+  border-color:var(--ui-accent) !important;
+  background:var(--ui-accent) !important;
+}
+.style-preview :is(.button.primary, .filters button[aria-pressed=true]):is(:hover,:focus-visible) {
+  color:#10212b !important;
+  background:#e0faff !important;
+}
+.style-preview .hero-gallery .button {
+  padding:5px 9px;
+  background:transparent !important;
+  border-color:transparent !important;
+  text-align:left;
+}
+.style-preview .credit-group summary:is(:hover,:focus-visible) { box-shadow:none; }
+
+@media(max-width:560px) {
+  .style-preview header nav a { padding:5px 6px; }
+}
+/* Optical uses generous spacing and a light underline for navigation. */
+:root[data-look="optical"] {
+  --display-font:"Geist", system-ui, sans-serif;
+  --ui-font:"Geist", system-ui, sans-serif;
+  --label-font:"Geist", system-ui, sans-serif;
+  --ui-accent:#b9f3ff;
+  --ui-line:#607784;
+  --ui-face:#263840;
+  --ui-hover:#263e4b;
+  --ui-radius:7px;
+  --control-weight:500;
+  --control-tracking:.005em;
+}
+[data-look="optical"] .hero h1 { font-weight:550; letter-spacing:-.085em; }
+[data-look="optical"] :is(.section h2,.detail h2) { font-weight:550; letter-spacing:-.07em; }
+[data-look="optical"] .over { letter-spacing:.1em; font-weight:600; }
+[data-look="optical"] :is(header nav a, .hero-gallery .button, .filters button:not([aria-pressed=true])) {
+  background:transparent !important;
+  border-color:transparent !important;
+}
+[data-look="optical"] header nav a:is(:hover,:focus-visible) {
+  text-decoration:underline !important;
+  text-decoration-color:var(--ui-accent) !important;
+  text-underline-offset:.36em;
+}
+[data-look="optical"] .credit-group summary { background:#25343e; }
+
+html.style-preview[data-look="optical"] :is([aria-pressed="true"], [aria-current]):is(:hover,:focus-visible) {
+  text-decoration:none !important;
+}
+.hero-gallery-heading { color:#81eeff; }
+html.style-preview[data-look="optical"] .hero-gallery .button,
+html.style-preview[data-look="optical"] .hero-gallery .button:is(:hover,:focus-visible) {
+  color:#f2f5f8 !important;
+  text-decoration:none !important;
+}
+html.style-preview[data-look="optical"] .hero-gallery .button:is(:hover,:focus-visible) {
+  background:#91d7ec1c !important;
+}
+#work .filters button { text-decoration:none !important; }
+.credit-external { margin:10px 0 0; font-size:.9rem; }
+.credit-external a { color:var(--ui-accent); text-underline-offset:.25em; }
+.credit-external a:is(:hover,:focus-visible) { text-decoration:underline; }
+.hero-gallery .button { gap:9px; width:100%; }
+.hero .hero-gallery .hero-gallery-thumb {
+  position:static;
+  display:block;
+  flex:0 0 52px;
+  width:52px;
+  height:32px;
+  border-radius:4px;
+  object-fit:cover;
+  object-position:center;
+  background:#101e2a;
+}
+#gallery-media { background:#070a0f; border-radius:8px; overflow:hidden; }
+#gallery-media :is(img,video) {
+  display:block; width:100%; height:clamp(138px,34.56vh,400px); object-fit:contain; background:#070a0f;
+}
+.filmstrip button { position:relative; }
+.video-marker { position:absolute; right:7px; bottom:7px; padding:1px 5px; border-radius:4px; background:#111b25e8; color:#fff; }
+.subgallery-controls {
+  display:flex;
+  flex-wrap:wrap;
+  gap:5px;
+  padding:2px 0 8px;
+}
+.subgallery-controls button {
+  padding:5px 8px;
+  border:1px solid #526b7c;
+  border-radius:5px;
+  background:#182b3a;
+  color:#edf9ff;
+  font-size:.8125rem;
+}
+.subgallery-controls button[aria-pressed="true"] {
+  background:#b5e6f2;
+  border-color:#b5e6f2;
+  color:#102533;
+}
+.subgallery-controls button:is(:hover,:focus-visible) { border-color:#b5e6f2; }
+#work #projects {
+  grid-template-columns:repeat(6,minmax(0,1fr));
+  gap:10px;
+}
+#work .card .info { padding:7px 8px 9px; }
+#work .card .name { font-size:.9rem; }
+@media (max-width:1040px) {
+  #work #projects { grid-template-columns:repeat(5,minmax(0,1fr)); }
+}
+@media (max-width:850px) {
+  #work #projects { grid-template-columns:repeat(4,minmax(0,1fr)); }
+}
+@media (max-width:620px) {
+  #work #projects { grid-template-columns:repeat(3,minmax(0,1fr)); }
+}
+@media (max-width:420px) {
+  #work #projects { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+
+.work-showcase {
+  position:relative;
+  margin:0 0 18px;
+  background:#0c151f;
+  border:1px solid #355065;
+  border-radius:9px;
+}
+.work-showcase-project {
+  position:relative;
+  isolation:isolate;
+  display:grid;
+  align-items:end;
+  width:100%;
+  min-height:clamp(250px,38vw,480px);
+  overflow:hidden;
+  padding:clamp(17px,3vw,38px);
+  border:0;
+  border-radius:inherit;
+  background:#0c151f;
+  color:var(--ink);
+  text-align:left;
+}
+.work-showcase-image, .work-showcase-image img {
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+}
+.work-showcase-image { z-index:-2; }
+.work-showcase-image img { object-fit:cover; animation:work-showcase-fade .55s ease both; }
+.work-showcase-project::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  background:linear-gradient(0deg,#07111a 0%,#07111ad4 14%,transparent 62%);
+  pointer-events:none;
+}
+.work-showcase-caption { display:grid; justify-items:start; gap:4px; }
+.work-showcase-caption strong { font-size:clamp(1.3rem,3.5vw,2.45rem); line-height:1.1; }
+.work-showcase-link { font-size:.86rem; color:#c4ddec; }
+.work-showcase-project:is(:hover,:focus-visible) .work-showcase-link { color:var(--cyan); }
+.work-showcase-controls {
+  position:absolute;
+  top:12px;
+  right:12px;
+  display:flex;
+  gap:5px;
+  padding:4px;
+  border-radius:7px;
+  background:#08131be8;
+}
+.work-showcase-controls .button { padding:4px 9px; min-height:36px; }
+@keyframes work-showcase-fade { from { opacity:.35; } to { opacity:1; } }
+@media (prefers-reduced-motion:reduce) { .work-showcase-image img { animation:none; } }
+.studio-list {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:0 18px;
+  padding:0;
+  margin:0;
+  list-style:none;
+}
+.studio-list li { padding:7px 0; border-bottom:1px solid #829bab38; }
+@media (max-width:360px) { .studio-list { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<header><div class="wrap"><a href="#top" class="brand"><span>◈</span>FX STATION</a><nav aria-label="Main navigation"><a href="#work">Work</a><a href="#credits">Credits</a><a href="#recognition">Recognition</a><a href="#about">About</a></nav></div></header>
+<main id="top">
+<section class="hero" aria-labelledby="title">
+<span class="hero-frame" aria-hidden="true"></span>
+<div class="wrap"><p class="over">The visual effects archive of Jose A. Perez</p><h1 id="title">FX<span>STATION</span></h1><p>Spaceships, digital environments, and screen-ready assets from a career in visual effects.</p><div class="actions hero-action-grid">
+  <a class="button primary" href="#work">Explore the work</a>
+  <a class="button" href="#credits">Browse credits</a>
+  <button type="button" class="button" id="hero-orbit-toggle">Play rotation</button>
+  <button type="button" class="button" id="ambience-toggle">Play ambience</button>
+</div>
+<div class="hero-control-status"><span id="ambience-status" role="status"></span></div>
+</div>
+<div class="selector">
+  <div class="disc-stage">
+    <canvas id="hero-terrain" aria-hidden="true"></canvas>
+    <div class="hero-orbit">
+      <video id="hero-orbit-video" data-matte-src="assets/fxstation-hero-gunmetal-matte.mp4" muted playsinline loop preload="metadata" poster="assets/fxstation-hero-gunmetal-clean-poster.png" aria-hidden="true">
+        <source src="assets/fxstation-hero-gunmetal-clean.webm" type="video/webm">
+        <source src="assets/fxstation-hero-gunmetal-clean.mp4" type="video/mp4">
+      </video>
+      <span class="hero-orbit-caption" aria-hidden="true">Portfolio</span>
+      <div class="gallery-disc" role="group" aria-label="Gallery categories"></div>
+    </div>
+  </div>
+  <section class="hero-gallery-panel" aria-labelledby="hero-gallery-heading">
+    <h2 id="hero-gallery-heading" class="hero-gallery-heading" aria-live="polite">Television galleries</h2>
+    <ul class="hero-gallery" aria-labelledby="hero-gallery-heading" tabindex="0"></ul>
+  </section>
+</div>
+<audio id="ambience" preload="none" loop src="assets/fxstation-spacey-ambience-4.mp3"></audio>
+</section>
+<section class="section wrap" id="work"><div class="section-top"><div><p class="over">Portfolio</p><h2>Selected work</h2><p class="intro">Production stills, published illustrations, and development work from the original FX Station galleries.</p></div><div class="filters" aria-label="Filter projects"><button aria-pressed="true">All</button><button aria-pressed="false">Television</button><button aria-pressed="false">Print</button><button aria-pressed="false">Prototype</button></div></div>
+<div id="work-showcase" class="work-showcase" role="region" aria-label="Featured projects" hidden>
+  <button type="button" class="work-showcase-project" id="work-showcase-project">
+    <span class="work-showcase-image" id="work-showcase-image"></span>
+    <span class="work-showcase-caption">
+      <span class="meta" id="work-showcase-type"></span>
+      <strong id="work-showcase-title"></strong>
+      <span class="work-showcase-link">Open gallery ↗</span>
+    </span>
+  </button>
+  <div class="work-showcase-controls" role="group" aria-label="Slideshow controls">
+    <button type="button" class="button" id="work-showcase-previous" aria-label="Previous featured project">‹</button>
+    <button type="button" class="button" id="work-showcase-play">Pause</button>
+    <button type="button" class="button" id="work-showcase-next" aria-label="Next featured project">›</button>
+  </div>
+</div>
+<div class="grid" id="projects"></div></section>
+<section class="section wrap" id="credits"><div class="section-top"><div><p class="over">Career archive</p><h2>Credits</h2><p class="intro">Television, film, game cinematics, music videos, advertising, and print.</p><p class="credit-external"><a href="https://www.imdb.com/name/nm0673527/">View IMDb profile</a></p></div><label class="search">Search credits<input type="search" id="credit-search" placeholder="Try Firefly or Serenity"></label></div><div id="credit-list" class="credit-grid"></div><p id="no-credits" role="status" hidden>No credits match your search.</p></section>
+<section class="section wrap" id="recognition"><div class="split"><div><p class="over">Awards &amp; nominations</p><h2>Recognition</h2><p>Industry recognition from my VFX career, including awards for productions I contributed to.</p></div><dl class="awards"><div><dt>Visual Effects Society</dt><dd>1 win · 1 nomination</dd></div><div><dt>Emmy Awards</dt><dd>Contributions to 3 wins</dd></div><div><dt>Grammy Awards</dt><dd>1 nomination listed</dd></div><div><dt>MTV Video Music Awards</dt><dd>Contribution to 1 win</dd></div><div><dt>Bronze Pencil</dt><dd>1 award listed</dd></div><div><dt>Clio Awards</dt><dd>Contribution to 1 Silver Clio</dd></div><div><dt>Interactive website</dt><dd>Automotive media contribution</dd></div></dl></div></section>
+<section class="section wrap" id="about"><div class="split"><div><p class="over">About the artist</p><h2>Jose A. Perez</h2><p>I spent more than a decade working in visual effects, with a focus on 3D modeling and texturing. My work spans television, film, game cinematics, advertising, and print. FX Station brings together the images, credits, and stories from that chapter of my career.</p></div><div><h3>Studios and clients</h3><ul class="studio-list"><li>RedEarth VFX</li><li>Atmosphere</li><li>Zoic Studios</li><li>Brick House VFX</li><li>Universal Studios</li><li>Pegasus Prod.</li><li>Branit VFX</li><li>Sundog Films</li><li>F5FX</li><li>Strange Engine</li><li>Radium</li><li>Foundation Imaging</li><li>Smuggler</li><li>Andromeda Prod.</li><li>Paramount</li><li>Simon &amp; Shuster PB</li><li>Empathy Labs</li><li>EOS Pictures</li><li>Electronic Arts</li></ul></div></section>
+</main>
+<footer><div class="wrap"><span>FX Station · Jose A. Perez</span><a href="mailto:jose@fxstation.net">jose@fxstation.net</a></div></footer>
+<dialog id="gallery" aria-labelledby="project-title">
+  <div id="gallery-groups" class="subgallery-controls" role="group" aria-label="Subgalleries" hidden></div>
+  <div class="gallery-stage">
+    <div id="gallery-media"></div>
+    <button class="stage-button" id="previous" aria-label="Previous frame">‹</button>
+    <button class="stage-button" id="next" aria-label="Next frame">›</button>
+  </div>
+  <div class="filmstrip" id="filmstrip" role="group" aria-label="Gallery frames"></div>
+  <div class="detail">
+    <div class="gallery-controls">
+      <span id="frame-number" aria-live="polite"></span>
+      <form method="dialog"><button autofocus>Close gallery</button></form>
+    </div>
+    <p class="meta" id="project-type"></p>
+    <h2 id="project-title"></h2>
+    <p id="project-notes"></p>
+  </div>
+</dialog>
+<script>
+const terrain = document.querySelector('#hero-terrain');
+const terrainContext = terrain.getContext('2d');
+if (terrainContext) {
+ const motion = matchMedia('(prefers-reduced-motion: reduce)');
+ const columns = 30;
+ const rows = 14;
+ let width = 0;
+ let height = 0;
+ let visible = false;
+ let frameId = 0;
+ let lastDraw = 0;
+
+ function drawTerrain(time) {
+  terrainContext.clearRect(0, 0, width, height);
+  const grid = Array.from({length: rows + 1}, (_, row) => {
+   const depth = row / rows;
+   const spread = .29 + .72 * depth;
+   return Array.from({length: columns + 1}, (_, column) => {
+    const lateral = column / columns - .5;
+    const wave = Math.sin(lateral * 13 - time + depth * 4) * .095
+      + Math.sin(lateral * 20 + time * .65 - depth * 6) * .035;
+    return [
+     width * (.5 + lateral * spread),
+     height * (.18 + depth ** 1.45 * .75 + wave * spread)
+    ];
+   });
+  });
+
+  const ink = terrainContext.createLinearGradient(0, 0, 0, height);
+  ink.addColorStop(0, 'rgba(91, 202, 255, 0)');
+  ink.addColorStop(.42, 'rgba(126, 224, 255, .42)');
+  ink.addColorStop(.78, 'rgba(76, 170, 222, .31)');
+  ink.addColorStop(1, 'rgba(76, 170, 222, 0)');
+  terrainContext.strokeStyle = ink;
+  terrainContext.lineWidth = 1;
+  terrainContext.beginPath();
+  for (const row of grid) {
+   terrainContext.moveTo(...row[0]);
+   for (const point of row.slice(1)) terrainContext.lineTo(...point);
+  }
+  for (let column = 0; column <= columns; column++) {
+   terrainContext.moveTo(...grid[0][column]);
+   for (const row of grid.slice(1)) terrainContext.lineTo(...row[column]);
+  }
+  terrainContext.stroke();
+ }
+
+ function animateTerrain(now) {
+  if (now - lastDraw >= 32) {
+   drawTerrain(now * .00085);
+   lastDraw = now;
+  }
+  frameId = requestAnimationFrame(animateTerrain);
+ }
+
+ function syncTerrain() {
+  cancelAnimationFrame(frameId);
+  if (width && height) drawTerrain(motion.matches ? 0 : performance.now() * .00085);
+  if (width && height && visible && !document.hidden && !motion.matches) {
+   frameId = requestAnimationFrame(animateTerrain);
+  }
+ }
+
+ new ResizeObserver(() => {
+  width = terrain.clientWidth;
+  height = terrain.clientHeight;
+  const scale = Math.min(devicePixelRatio || 1, 2);
+  terrain.width = Math.round(width * scale);
+  terrain.height = Math.round(height * scale);
+  terrainContext.setTransform(scale, 0, 0, scale, 0, 0);
+  syncTerrain();
+ }).observe(terrain);
+ new IntersectionObserver(([entry]) => {
+  visible = entry.isIntersecting;
+  syncTerrain();
+ }).observe(terrain);
+ motion.addEventListener('change', syncTerrain);
+ document.addEventListener('visibilitychange', syncTerrain);
+}
+
+const projects = [{"id":"battlestar","title":"Battlestar Galactica","type":"Television","category":"Television","notes":"I modeled and textured ships and environments for the Battlestar Galactica miniseries, the series itself, and Razor. I also lit the Cylon BaseStars and built lighting rigs for Pegasus.","match":["Battlestar Galactica"],"entries":[{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/basestars-001.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/basestars-001-thumb.jpg","group":"BaseStars","label":"BaseStars 001"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/basestars-002.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/basestars-002-thumb.jpg","group":"BaseStars","label":"BaseStars 002"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/basestars-003.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/basestars-003-thumb.jpg","group":"BaseStars","label":"BaseStars 003"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/basestars-004.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/basestars-004-thumb.jpg","group":"BaseStars","label":"BaseStars 004"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/basestars-005.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/basestars-005-thumb.jpg","group":"BaseStars","label":"BaseStars 005"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/basestars-006.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/basestars-006-thumb.jpg","group":"BaseStars","label":"BaseStars 006"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/basestars-007.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/basestars-007-thumb.jpg","group":"BaseStars","label":"BaseStars 007"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/caprica-city-001.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/caprica-city-001-thumb.jpg","group":"Caprica City","label":"Caprica City 001"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/caprica-city-002.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/caprica-city-002-thumb.jpg","group":"Caprica City","label":"Caprica City 002"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/caprica-city-003.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/caprica-city-003-thumb.jpg","group":"Caprica City","label":"Caprica City 003"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/caprica-city-004.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/caprica-city-004-thumb.jpg","group":"Caprica City","label":"Caprica City 004"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/caprica-city-005.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/caprica-city-005-thumb.jpg","group":"Caprica City","label":"Caprica City 005"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/caprica-city-006.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/caprica-city-006-thumb.jpg","group":"Caprica City","label":"Caprica City 006"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/caprica-city-007.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/caprica-city-007-thumb.jpg","group":"Caprica City","label":"Caprica City 007"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/caprica-city-008.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/caprica-city-008-thumb.jpg","group":"Caprica City","label":"Caprica City 008"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/caprica-city-009.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/caprica-city-009-thumb.jpg","group":"Caprica City","label":"Caprica City 009"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/caprica-city-010.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/caprica-city-010-thumb.jpg","group":"Caprica City","label":"Caprica City 010"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/caprica-city-011.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/caprica-city-011-thumb.jpg","group":"Caprica City","label":"Caprica City 011"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/caprica-city-012.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/caprica-city-012-thumb.jpg","group":"Caprica City","label":"Caprica City 012"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/colonial-one-001.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/colonial-one-001-thumb.jpg","group":"Colonial One","label":"Colonial One 001"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/colonial-one-002.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/colonial-one-002-thumb.jpg","group":"Colonial One","label":"Colonial One 002"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/colonial-one-003.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/colonial-one-003-thumb.jpg","group":"Colonial One","label":"Colonial One 003"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/colonial-one-004.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/colonial-one-004-thumb.jpg","group":"Colonial One","label":"Colonial One 004"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/colonial-one-005.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/colonial-one-005-thumb.jpg","group":"Colonial One","label":"Colonial One 005"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/colonial-one-006.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/colonial-one-006-thumb.jpg","group":"Colonial One","label":"Colonial One 006"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/colonial-one-007.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/colonial-one-007-thumb.jpg","group":"Colonial One","label":"Colonial One 007"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/colonial-one-008.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/colonial-one-008-thumb.jpg","group":"Colonial One","label":"Colonial One 008"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/colonial-one-009.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/colonial-one-009-thumb.jpg","group":"Colonial One","label":"Colonial One 009"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/colonial-one-010.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/colonial-one-010-thumb.jpg","group":"Colonial One","label":"Colonial One 010"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/colonial-one-011.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/colonial-one-011-thumb.jpg","group":"Colonial One","label":"Colonial One 011"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/colonial-one-012.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/colonial-one-012-thumb.jpg","group":"Colonial One","label":"Colonial One 012"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/colonial-one-013.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/colonial-one-013-thumb.jpg","group":"Colonial One","label":"Colonial One 013"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/colonial-one-014.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/colonial-one-014-thumb.jpg","group":"Colonial One","label":"Colonial One 014"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/colonial-one-015.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/colonial-one-015-thumb.jpg","group":"Colonial One","label":"Colonial One 015"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/colonial-one-016.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/colonial-one-016-thumb.jpg","group":"Colonial One","label":"Colonial One 016"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/colonial-one-017.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/colonial-one-017-thumb.jpg","group":"Colonial One","label":"Colonial One 017"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/colonial-one-018.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/colonial-one-018-thumb.jpg","group":"Colonial One","label":"Colonial One 018"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/colonial-one-019.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/colonial-one-019-thumb.jpg","group":"Colonial One","label":"Colonial One 019"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/demetrius-001.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/demetrius-001-thumb.jpg","group":"Demetrius","label":"Demetrius 001"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/demetrius-002.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/demetrius-002-thumb.jpg","group":"Demetrius","label":"Demetrius 002"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/demetrius-003.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/demetrius-003-thumb.jpg","group":"Demetrius","label":"Demetrius 003"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/demetrius-004.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/demetrius-004-thumb.jpg","group":"Demetrius","label":"Demetrius 004"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/demetrius-005.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/demetrius-005-thumb.jpg","group":"Demetrius","label":"Demetrius 005"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/demetrius-006.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/demetrius-006-thumb.jpg","group":"Demetrius","label":"Demetrius 006"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/pegasus-001.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/pegasus-001-thumb.jpg","group":"Pegasus","label":"Pegasus 001"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/pegasus-002.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/pegasus-002-thumb.jpg","group":"Pegasus","label":"Pegasus 002"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/pegasus-003.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/pegasus-003-thumb.jpg","group":"Pegasus","label":"Pegasus 003"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/pegasus-004.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/pegasus-004-thumb.jpg","group":"Pegasus","label":"Pegasus 004"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/pegasus-005.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/pegasus-005-thumb.jpg","group":"Pegasus","label":"Pegasus 005"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/pegasus-006.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/pegasus-006-thumb.jpg","group":"Pegasus","label":"Pegasus 006"},{"kind":"image","src":"assets/fxstation-gallery-media/battlestar-galactica/pegasus-007.jpg","thumb":"assets/fxstation-gallery-media/battlestar-galactica/pegasus-007-thumb.jpg","group":"Pegasus","label":"Pegasus 007"}],"groupNotes":{"BaseStars":"I modeled and lit the original Cylon BaseStars in LightWave, hand-painting their textures in Photoshop. As I recall, these models appeared during the first season or two of Battlestar Galactica before being upgraded and retextured later in the series.","Caprica City":"One of the more creatively rewarding assignments on Battlestar Galactica was designing and building Caprica City from scratch. With only a few general guidelines and a great deal of creative freedom, I was able to develop the city’s architecture and overall look.\n\nI built the city in LightWave, using Modo for much of the additional geometry, and textured everything using a combination of procedural textures and Photoshop maps.\n\nAlthough I created numerous views of the city, only one ultimately made it into the opening of the Battlestar Galactica miniseries. The city was also featured in the spin-off series Caprica.","Colonial One":"Unlike Caprica City, Colonial One came with some initial concept drawings, which I believe were created by Eric Chu. While those drawings established the basic design, I was still given considerable creative freedom to develop the ship’s finer details.\n\nAs I recall, I modeled Colonial One in LightWave and textured it in Photoshop. I also developed and tested several rigging solutions for the movable rear fins that protect the engine assembly.\n\nIn addition to the ship itself, I created the airport environment seen during Colonial One’s introduction, where the vessel is docked and awaiting passengers before its first voyage on screen.\n\nI believe my original model remained in use through roughly the third season. In later seasons, the team added weathering and damage to reflect the ship’s experiences. The model continued to evolve to accommodate increasingly demanding camera push-ins and close-up shots.","Demetrius":"Working from the supplied concept artwork, I modeled the Demetrius in LightWave and textured it in Photoshop. The ship went through several design iterations during production.\n\nThe version featured in this gallery represents my work prior to the final revisions. As I recall, the producers requested some changes to the forward section of the ship to improve its appearance during three-quarter camera push-ins. Other members of the VFX team made those adjustments, leaving most of the original design intact.","Pegasus":"The Pegasus was one of the most enjoyable projects I worked on during my time on Battlestar Galactica. I was given approximately three concept drawings by Doug Drexler and considerable creative freedom to develop the design.\n\nThe direction was to find a balance between Doug’s concepts and the appearance of the original Pegasus, while bringing my own interpretation to the ship. The version you see here is the result of that creative process.\n\nI modeled the Pegasus primarily in LightWave, with some additional geometry created in Modo, and textured it in Photoshop. I also developed several lighting rigs before handing the completed asset over to the VFX animation team.\n\nIt was an incredibly rewarding project, and I’m still proud of how the Pegasus turned out."}},{"id":"stargate","title":"Stargate SG-1 & Atlantis","type":"Television","category":"Television","notes":"My work on Stargate SG-1 and Stargate Atlantis included designing, modeling, texturing and lighting spacecraft, as well as rebuilding the City of Atlantis at a significantly higher resolution.","match":["Stargate Atlantis","Stargate SG-1"],"entries":[{"kind":"image","src":"assets/fxstation-gallery-media/stargate-sg-1-atlantis/atlantis-001.jpg","thumb":"assets/fxstation-gallery-media/stargate-sg-1-atlantis/atlantis-001-thumb.jpg","group":"Atlantis","label":"Atlantis 001"},{"kind":"image","src":"assets/fxstation-gallery-media/stargate-sg-1-atlantis/atlantis-002.jpg","thumb":"assets/fxstation-gallery-media/stargate-sg-1-atlantis/atlantis-002-thumb.jpg","group":"Atlantis","label":"Atlantis 002"},{"kind":"image","src":"assets/fxstation-gallery-media/stargate-sg-1-atlantis/atlantis-003.jpg","thumb":"assets/fxstation-gallery-media/stargate-sg-1-atlantis/atlantis-003-thumb.jpg","group":"Atlantis","label":"Atlantis 003"},{"kind":"image","src":"assets/fxstation-gallery-media/stargate-sg-1-atlantis/atlantis-004.jpg","thumb":"assets/fxstation-gallery-media/stargate-sg-1-atlantis/atlantis-004-thumb.jpg","group":"Atlantis","label":"Atlantis 004"},{"kind":"image","src":"assets/fxstation-gallery-media/stargate-sg-1-atlantis/atlantis-005.jpg","thumb":"assets/fxstation-gallery-media/stargate-sg-1-atlantis/atlantis-005-thumb.jpg","group":"Atlantis","label":"Atlantis 005"},{"kind":"image","src":"assets/fxstation-gallery-media/stargate-sg-1-atlantis/atlantis-006.jpg","thumb":"assets/fxstation-gallery-media/stargate-sg-1-atlantis/atlantis-006-thumb.jpg","group":"Atlantis","label":"Atlantis 006"},{"kind":"image","src":"assets/fxstation-gallery-media/stargate-sg-1-atlantis/daedalus-001.jpg","thumb":"assets/fxstation-gallery-media/stargate-sg-1-atlantis/daedalus-001-thumb.jpg","group":"Daedalus","label":"Daedalus 001"},{"kind":"image","src":"assets/fxstation-gallery-media/stargate-sg-1-atlantis/daedalus-002.jpg","thumb":"assets/fxstation-gallery-media/stargate-sg-1-atlantis/daedalus-002-thumb.jpg","group":"Daedalus","label":"Daedalus 002"},{"kind":"image","src":"assets/fxstation-gallery-media/stargate-sg-1-atlantis/daedalus-003.jpg","thumb":"assets/fxstation-gallery-media/stargate-sg-1-atlantis/daedalus-003-thumb.jpg","group":"Daedalus","label":"Daedalus 003"},{"kind":"image","src":"assets/fxstation-gallery-media/stargate-sg-1-atlantis/daedalus-004.jpg","thumb":"assets/fxstation-gallery-media/stargate-sg-1-atlantis/daedalus-004-thumb.jpg","group":"Daedalus","label":"Daedalus 004"},{"kind":"image","src":"assets/fxstation-gallery-media/stargate-sg-1-atlantis/x-302-001.jpg","thumb":"assets/fxstation-gallery-media/stargate-sg-1-atlantis/x-302-001-thumb.jpg","group":"X-302","label":"X-302 001"},{"kind":"image","src":"assets/fxstation-gallery-media/stargate-sg-1-atlantis/x-302-002.jpg","thumb":"assets/fxstation-gallery-media/stargate-sg-1-atlantis/x-302-002-thumb.jpg","group":"X-302","label":"X-302 002"},{"kind":"image","src":"assets/fxstation-gallery-media/stargate-sg-1-atlantis/x-302-003.jpg","thumb":"assets/fxstation-gallery-media/stargate-sg-1-atlantis/x-302-003-thumb.jpg","group":"X-302","label":"X-302 003"},{"kind":"image","src":"assets/fxstation-gallery-media/stargate-sg-1-atlantis/x-302-004.jpg","thumb":"assets/fxstation-gallery-media/stargate-sg-1-atlantis/x-302-004-thumb.jpg","group":"X-302","label":"X-302 004"},{"kind":"video","src":"assets/fxstation-gallery-media/stargate-sg-1-atlantis/008.mp4","thumb":"assets/fxstation-gallery-media/stargate-sg-1-atlantis/008-thumb.jpg","group":"Atlantis","label":"Stargate Atlantis"},{"kind":"video","src":"assets/fxstation-gallery-media/stargate-sg-1-atlantis/009.mp4","thumb":"assets/fxstation-gallery-media/stargate-sg-1-atlantis/009-thumb.jpg","group":"Daedalus","label":"13x01_NTSC_24fps_LB_01"},{"kind":"video","src":"assets/fxstation-gallery-media/stargate-sg-1-atlantis/010.mp4","thumb":"assets/fxstation-gallery-media/stargate-sg-1-atlantis/010-thumb.jpg","group":"Daedalus","label":"19x01_NTSC_24fps_LB_01"},{"kind":"video","src":"assets/fxstation-gallery-media/stargate-sg-1-atlantis/011.mp4","thumb":"assets/fxstation-gallery-media/stargate-sg-1-atlantis/011-thumb.jpg","group":"Daedalus","label":"45x01_NTSC_24fps_LB_01"},{"kind":"video","src":"assets/fxstation-gallery-media/stargate-sg-1-atlantis/040.mp4","thumb":"assets/fxstation-gallery-media/stargate-sg-1-atlantis/040-thumb.jpg","group":"SG-1","label":"f302temp"},{"kind":"video","src":"assets/fxstation-gallery-media/stargate-sg-1-atlantis/041.mp4","thumb":"assets/fxstation-gallery-media/stargate-sg-1-atlantis/041-thumb.jpg","group":"SG-1","label":"F-302"}],"groupNotes":{"Atlantis":"Although another studio had built a version of Atlantis for the first season, I was approached by the production company to rebuild the entire city from scratch at a significantly higher resolution.\n\nIronically, I wasn't provided with any architectural plans or concept drawings. Instead, I had to reconstruct the city using screen captures and other reference materials supplied by production. It was a considerable challenge, but I'm particularly happy with how the city turned out.\n\nI modeled the majority of the city in Modo before bringing it into LightWave for additional refinement, texturing and lighting. The textures were a combination of photographic image maps created in Photoshop and baked ambient occlusion maps.\n\nMany of the buildings I created were subsequently repurposed for other city variations throughout the series.","Daedalus":"The Daedalus was another one of those projects that was an absolute pleasure to work on. I was given considerable creative freedom, with the goal of creating something more visually striking than the previous Earth-based ships in the Stargate universe.\n\nWhile drawing inspiration from the existing designs, I also dug deep into my years of experience designing and building spaceships to give the Daedalus a distinctive and exciting new look.\n\nI modeled, textured and lit the ship in LightWave, creating custom texture maps in Photoshop and incorporating baked ambient occlusion maps to add grime, dirt and depth to the hull's intricate surface details.","X-302":"The X-302 was a more straightforward rebuild. I had production photographs of the physical stand-ins to work from, so the objective was to recreate the craft as faithfully as possible while staying true to the source material.\n\nI modeled, textured and lit the X-302 in LightWave, using Photoshop to create custom texture maps and baked ambient occlusion maps to bring out the finer surface details.\n\nIn many ways, this was simply the digital equivalent of building model kits as a kid, something I've always enjoyed."}},{"id":"shipsoftheline","title":"Star Trek: Ships of the Line","type":"Print","category":"Print & web","notes":"During my years at Foundation Imaging, I had the pleasure of working alongside Doug Drexler, Lee Stringer, Emile Smith and several other incredibly talented artists. My friendship with Doug continued long after our time at Foundation, and when he returned to Star Trek, he made a point of involving me in Trek-related projects whenever the opportunity arose.\n\nOne of those opportunities was contributing to the Star Trek: Ships of the Line calendars.\n\nEvery year presented a different creative challenge. I was given the freedom to explore my own ideas and submit several preliminary compositions. Doug would then take those concepts through the approval process before I proceeded with the final high-resolution artwork for print.\n\nBetween 2004 and 2009, I created six illustrations for the calendar series, including the 2004 cover. The artwork was also subsequently collected in a Ships of the Line book.\n\nMy primary tools for these assignments were LightWave, Modo, Maya and Photoshop.","match":["Star Trek: Ships of the Line"],"entries":[{"kind":"image","src":"assets/fxstation-gallery-media/star-trek-ships-of-the-line/star-trek-ships-of-the-line-001.jpg","thumb":"assets/fxstation-gallery-media/star-trek-ships-of-the-line/star-trek-ships-of-the-line-001-thumb.jpg","group":"","label":"Star Trek: Ships of the Line 001"},{"kind":"image","src":"assets/fxstation-gallery-media/star-trek-ships-of-the-line/star-trek-ships-of-the-line-002.jpg","thumb":"assets/fxstation-gallery-media/star-trek-ships-of-the-line/star-trek-ships-of-the-line-002-thumb.jpg","group":"","label":"Star Trek: Ships of the Line 002"},{"kind":"image","src":"assets/fxstation-gallery-media/star-trek-ships-of-the-line/star-trek-ships-of-the-line-003.jpg","thumb":"assets/fxstation-gallery-media/star-trek-ships-of-the-line/star-trek-ships-of-the-line-003-thumb.jpg","group":"","label":"Star Trek: Ships of the Line 003"},{"kind":"image","src":"assets/fxstation-gallery-media/star-trek-ships-of-the-line/star-trek-ships-of-the-line-004.jpg","thumb":"assets/fxstation-gallery-media/star-trek-ships-of-the-line/star-trek-ships-of-the-line-004-thumb.jpg","group":"","label":"Star Trek: Ships of the Line 004"},{"kind":"image","src":"assets/fxstation-gallery-media/star-trek-ships-of-the-line/star-trek-ships-of-the-line-005.jpg","thumb":"assets/fxstation-gallery-media/star-trek-ships-of-the-line/star-trek-ships-of-the-line-005-thumb.jpg","group":"","label":"Star Trek: Ships of the Line 005"}]},{"id":"terminator","title":"Terminator: The Sarah Connor Chronicles","type":"Television","category":"Television","notes":"I had the pleasure of working closely with James Lima, who was producing and designing the new T-8 series of Terminators. My responsibility was to build the 3D model of the T-888.\n\nI built the majority of the geometry in Modo before moving the model into LightWave, where I completed the texturing and lighting. The finished asset was then exported to Maya for rigging and animation, where the VFX team brought the T-888 to life on screen.\n\nIt was an amazing production to be a part of, and one I thoroughly enjoyed working on.","match":["Terminator: The Sarah Connor Chronicles"],"entries":[{"kind":"image","src":"assets/fxstation-gallery-media/terminator-the-sarah-connor-chronicles/terminator-the-sarah-connor-chronicles-001.jpg","thumb":"assets/fxstation-gallery-media/terminator-the-sarah-connor-chronicles/terminator-the-sarah-connor-chronicles-001-thumb.jpg","group":"","label":"Terminator: The Sarah Connor Chronicles 001"},{"kind":"image","src":"assets/fxstation-gallery-media/terminator-the-sarah-connor-chronicles/terminator-the-sarah-connor-chronicles-002.jpg","thumb":"assets/fxstation-gallery-media/terminator-the-sarah-connor-chronicles/terminator-the-sarah-connor-chronicles-002-thumb.jpg","group":"","label":"Terminator: The Sarah Connor Chronicles 002"},{"kind":"image","src":"assets/fxstation-gallery-media/terminator-the-sarah-connor-chronicles/terminator-the-sarah-connor-chronicles-003.jpg","thumb":"assets/fxstation-gallery-media/terminator-the-sarah-connor-chronicles/terminator-the-sarah-connor-chronicles-003-thumb.jpg","group":"","label":"Terminator: The Sarah Connor Chronicles 003"},{"kind":"video","src":"assets/fxstation-gallery-media/terminator-the-sarah-connor-chronicles/008.mp4","thumb":"assets/fxstation-gallery-media/terminator-the-sarah-connor-chronicles/008-thumb.jpg","group":"","label":"Term-888"}]},{"id":"ironmanproto","title":"Iron Man Mark III Suit","type":"Prototype","category":"Other projects & prototypes","notes":"For an early test on the first Iron Man film, I had all of two weeks to model and texture the Mark III suit and get it into the hands of the animators.\n\nI started with concept art showing a modern take on the Iron Man armor. I built and textured the suit in Modo, working with LightWave alongside it as I often did at the time. I painted the custom texture maps in Photoshop.","match":["Iron Man Mark III Suit"],"entries":[{"kind":"video","src":"assets/fxstation-gallery-media/iron-man-mark-iii-suit/001.mp4","thumb":"assets/fxstation-gallery-media/iron-man-mark-iii-suit/001-thumb.jpg","group":"","label":"early_iron_man_cgi_tests (360p)"}]},{"id":"odyssey5","title":"Odyssey 5","type":"Television","category":"Television","notes":"Odyssey 5 was a great show to work on. I modeled the space shuttle featured in the series and the International Space Station, and I worked on the sequence in which Earth explodes. At the other end of the scale, I modeled and animated alien bacteria as seen through an electron microscope.\n\nI used NewTek’s LightWave for modeling, texturing, rigging and animation on Odyssey 5. It was my main tool for much of my career in visual effects.","match":["Odyssey 5"],"entries":[{"kind":"image","src":"assets/fxstation-gallery-media/odyssey-5/odyssey-5-001.jpg","thumb":"assets/fxstation-gallery-media/odyssey-5/odyssey-5-001-thumb.jpg","group":"","label":"Odyssey 5 001"},{"kind":"image","src":"assets/fxstation-gallery-media/odyssey-5/odyssey-5-002.jpg","thumb":"assets/fxstation-gallery-media/odyssey-5/odyssey-5-002-thumb.jpg","group":"","label":"Odyssey 5 002"},{"kind":"image","src":"assets/fxstation-gallery-media/odyssey-5/odyssey-5-003.jpg","thumb":"assets/fxstation-gallery-media/odyssey-5/odyssey-5-003-thumb.jpg","group":"","label":"Odyssey 5 003"},{"kind":"image","src":"assets/fxstation-gallery-media/odyssey-5/odyssey-5-004.jpg","thumb":"assets/fxstation-gallery-media/odyssey-5/odyssey-5-004-thumb.jpg","group":"","label":"Odyssey 5 004"},{"kind":"image","src":"assets/fxstation-gallery-media/odyssey-5/odyssey-5-005.jpg","thumb":"assets/fxstation-gallery-media/odyssey-5/odyssey-5-005-thumb.jpg","group":"","label":"Odyssey 5 005"},{"kind":"image","src":"assets/fxstation-gallery-media/odyssey-5/odyssey-5-006.jpg","thumb":"assets/fxstation-gallery-media/odyssey-5/odyssey-5-006-thumb.jpg","group":"","label":"Odyssey 5 006"},{"kind":"image","src":"assets/fxstation-gallery-media/odyssey-5/odyssey-5-007.jpg","thumb":"assets/fxstation-gallery-media/odyssey-5/odyssey-5-007-thumb.jpg","group":"","label":"Odyssey 5 007"},{"kind":"image","src":"assets/fxstation-gallery-media/odyssey-5/odyssey-5-008.jpg","thumb":"assets/fxstation-gallery-media/odyssey-5/odyssey-5-008-thumb.jpg","group":"","label":"Odyssey 5 008"},{"kind":"image","src":"assets/fxstation-gallery-media/odyssey-5/odyssey-5-009.jpg","thumb":"assets/fxstation-gallery-media/odyssey-5/odyssey-5-009-thumb.jpg","group":"","label":"Odyssey 5 009"},{"kind":"video","src":"assets/fxstation-gallery-media/odyssey-5/014.mp4","thumb":"assets/fxstation-gallery-media/odyssey-5/014-thumb.jpg","group":"","label":"o51"},{"kind":"video","src":"assets/fxstation-gallery-media/odyssey-5/015.mp4","thumb":"assets/fxstation-gallery-media/odyssey-5/015-thumb.jpg","group":"","label":"o52"},{"kind":"video","src":"assets/fxstation-gallery-media/odyssey-5/016.mp4","thumb":"assets/fxstation-gallery-media/odyssey-5/016-thumb.jpg","group":"","label":"o53"}]},{"id":"babylon5","title":"Babylon 5: The Lost Tales","type":"Television","category":"Television","notes":"I had access to all the original Babylon 5 models, but looking back at them, I could see how much work they needed. I decided to build new, high-polygon versions of the ships, from the Starfury fighters to the Centauri Vorchan battlecruisers.\n\nAs always, LightWave was my main modeling tool, and I painted the texture maps by hand in Photoshop. I was really pleased with how the new ships turned out.","match":["Babylon 5: The Lost Tales"],"entries":[{"kind":"image","src":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/babylon-5-the-lost-tales-001.jpg","thumb":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/babylon-5-the-lost-tales-001-thumb.jpg","group":"","label":"Babylon 5: The Lost Tales 001"},{"kind":"image","src":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/babylon-5-the-lost-tales-002.jpg","thumb":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/babylon-5-the-lost-tales-002-thumb.jpg","group":"","label":"Babylon 5: The Lost Tales 002"},{"kind":"image","src":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/babylon-5-the-lost-tales-003.jpg","thumb":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/babylon-5-the-lost-tales-003-thumb.jpg","group":"","label":"Babylon 5: The Lost Tales 003"},{"kind":"image","src":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/babylon-5-the-lost-tales-004.jpg","thumb":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/babylon-5-the-lost-tales-004-thumb.jpg","group":"","label":"Babylon 5: The Lost Tales 004"},{"kind":"image","src":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/babylon-5-the-lost-tales-005.jpg","thumb":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/babylon-5-the-lost-tales-005-thumb.jpg","group":"","label":"Babylon 5: The Lost Tales 005"},{"kind":"image","src":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/babylon-5-the-lost-tales-006.jpg","thumb":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/babylon-5-the-lost-tales-006-thumb.jpg","group":"","label":"Babylon 5: The Lost Tales 006"},{"kind":"image","src":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/babylon-5-the-lost-tales-007.jpg","thumb":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/babylon-5-the-lost-tales-007-thumb.jpg","group":"","label":"Babylon 5: The Lost Tales 007"},{"kind":"image","src":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/babylon-5-the-lost-tales-008.jpg","thumb":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/babylon-5-the-lost-tales-008-thumb.jpg","group":"","label":"Babylon 5: The Lost Tales 008"},{"kind":"image","src":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/babylon-5-the-lost-tales-009.jpg","thumb":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/babylon-5-the-lost-tales-009-thumb.jpg","group":"","label":"Babylon 5: The Lost Tales 009"},{"kind":"image","src":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/babylon-5-the-lost-tales-010.jpg","thumb":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/babylon-5-the-lost-tales-010-thumb.jpg","group":"","label":"Babylon 5: The Lost Tales 010"},{"kind":"image","src":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/babylon-5-the-lost-tales-011.jpg","thumb":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/babylon-5-the-lost-tales-011-thumb.jpg","group":"","label":"Babylon 5: The Lost Tales 011"},{"kind":"image","src":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/babylon-5-the-lost-tales-012.jpg","thumb":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/babylon-5-the-lost-tales-012-thumb.jpg","group":"","label":"Babylon 5: The Lost Tales 012"},{"kind":"image","src":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/babylon-5-the-lost-tales-013.jpg","thumb":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/babylon-5-the-lost-tales-013-thumb.jpg","group":"","label":"Babylon 5: The Lost Tales 013"},{"kind":"image","src":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/babylon-5-the-lost-tales-014.jpg","thumb":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/babylon-5-the-lost-tales-014-thumb.jpg","group":"","label":"Babylon 5: The Lost Tales 014"},{"kind":"image","src":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/babylon-5-the-lost-tales-015.jpg","thumb":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/babylon-5-the-lost-tales-015-thumb.jpg","group":"","label":"Babylon 5: The Lost Tales 015"},{"kind":"image","src":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/babylon-5-the-lost-tales-016.jpg","thumb":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/babylon-5-the-lost-tales-016-thumb.jpg","group":"","label":"Babylon 5: The Lost Tales 016"},{"kind":"image","src":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/babylon-5-the-lost-tales-017.jpg","thumb":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/babylon-5-the-lost-tales-017-thumb.jpg","group":"","label":"Babylon 5: The Lost Tales 017"},{"kind":"video","src":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/001.mp4","thumb":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/001-thumb.jpg","group":"","label":"b5_lost_tales_cg_models (360p)"},{"kind":"video","src":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/020.mp4","thumb":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/020-thumb.jpg","group":"Skylark","label":"sky_turn1"},{"kind":"video","src":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/021.mp4","thumb":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/021-thumb.jpg","group":"Skylark","label":"sky_turn2"},{"kind":"video","src":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/030.mp4","thumb":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/030-thumb.jpg","group":"Starfury","label":"sf_turn1"},{"kind":"video","src":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/031.mp4","thumb":"assets/fxstation-gallery-media/babylon-5-the-lost-tales/031-thumb.jpg","group":"Starfury","label":"sf_turn2"}]},{"id":"nypd2069","title":"NYPD 2069","type":"Television","category":"Television","notes":"NYPD 2069 was another fun pilot to work on. I got to imagine what New York City might look like in 2069, from the skyline to the flying police cars. I also created high-tech medical instruments for use in cybernetic medicine.\n\nI used LightWave for modeling, texturing and lighting, and Photoshop to create the custom texture maps.","match":["NYPD 2069"],"entries":[{"kind":"image","src":"assets/fxstation-gallery-media/nypd-2069/nypd-2069-001.jpg","thumb":"assets/fxstation-gallery-media/nypd-2069/nypd-2069-001-thumb.jpg","group":"","label":"NYPD 2069 001"},{"kind":"image","src":"assets/fxstation-gallery-media/nypd-2069/nypd-2069-002.jpg","thumb":"assets/fxstation-gallery-media/nypd-2069/nypd-2069-002-thumb.jpg","group":"","label":"NYPD 2069 002"},{"kind":"image","src":"assets/fxstation-gallery-media/nypd-2069/nypd-2069-003.jpg","thumb":"assets/fxstation-gallery-media/nypd-2069/nypd-2069-003-thumb.jpg","group":"","label":"NYPD 2069 003"},{"kind":"image","src":"assets/fxstation-gallery-media/nypd-2069/nypd-2069-004.jpg","thumb":"assets/fxstation-gallery-media/nypd-2069/nypd-2069-004-thumb.jpg","group":"","label":"NYPD 2069 004"},{"kind":"image","src":"assets/fxstation-gallery-media/nypd-2069/nypd-2069-005.jpg","thumb":"assets/fxstation-gallery-media/nypd-2069/nypd-2069-005-thumb.jpg","group":"","label":"NYPD 2069 005"},{"kind":"image","src":"assets/fxstation-gallery-media/nypd-2069/nypd-2069-006.jpg","thumb":"assets/fxstation-gallery-media/nypd-2069/nypd-2069-006-thumb.jpg","group":"","label":"NYPD 2069 006"},{"kind":"image","src":"assets/fxstation-gallery-media/nypd-2069/nypd-2069-007.jpg","thumb":"assets/fxstation-gallery-media/nypd-2069/nypd-2069-007-thumb.jpg","group":"","label":"NYPD 2069 007"},{"kind":"image","src":"assets/fxstation-gallery-media/nypd-2069/nypd-2069-008.jpg","thumb":"assets/fxstation-gallery-media/nypd-2069/nypd-2069-008-thumb.jpg","group":"","label":"NYPD 2069 008"},{"kind":"image","src":"assets/fxstation-gallery-media/nypd-2069/nypd-2069-009.jpg","thumb":"assets/fxstation-gallery-media/nypd-2069/nypd-2069-009-thumb.jpg","group":"","label":"NYPD 2069 009"},{"kind":"image","src":"assets/fxstation-gallery-media/nypd-2069/nypd-2069-010.jpg","thumb":"assets/fxstation-gallery-media/nypd-2069/nypd-2069-010-thumb.jpg","group":"","label":"NYPD 2069 010"},{"kind":"image","src":"assets/fxstation-gallery-media/nypd-2069/nypd-2069-011.jpg","thumb":"assets/fxstation-gallery-media/nypd-2069/nypd-2069-011-thumb.jpg","group":"","label":"NYPD 2069 011"},{"kind":"image","src":"assets/fxstation-gallery-media/nypd-2069/nypd-2069-012.jpg","thumb":"assets/fxstation-gallery-media/nypd-2069/nypd-2069-012-thumb.jpg","group":"","label":"NYPD 2069 012"},{"kind":"image","src":"assets/fxstation-gallery-media/nypd-2069/nypd-2069-013.jpg","thumb":"assets/fxstation-gallery-media/nypd-2069/nypd-2069-013-thumb.jpg","group":"","label":"NYPD 2069 013"},{"kind":"image","src":"assets/fxstation-gallery-media/nypd-2069/nypd-2069-014.jpg","thumb":"assets/fxstation-gallery-media/nypd-2069/nypd-2069-014-thumb.jpg","group":"","label":"NYPD 2069 014"},{"kind":"image","src":"assets/fxstation-gallery-media/nypd-2069/nypd-2069-015.jpg","thumb":"assets/fxstation-gallery-media/nypd-2069/nypd-2069-015-thumb.jpg","group":"","label":"NYPD 2069 015"},{"kind":"image","src":"assets/fxstation-gallery-media/nypd-2069/nypd-2069-016.jpg","thumb":"assets/fxstation-gallery-media/nypd-2069/nypd-2069-016-thumb.jpg","group":"","label":"NYPD 2069 016"},{"kind":"image","src":"assets/fxstation-gallery-media/nypd-2069/nypd-2069-017.jpg","thumb":"assets/fxstation-gallery-media/nypd-2069/nypd-2069-017-thumb.jpg","group":"","label":"NYPD 2069 017"},{"kind":"video","src":"assets/fxstation-gallery-media/nypd-2069/001.mp4","thumb":"assets/fxstation-gallery-media/nypd-2069/001-thumb.jpg","group":"","label":"nypd1"},{"kind":"video","src":"assets/fxstation-gallery-media/nypd-2069/002.mp4","thumb":"assets/fxstation-gallery-media/nypd-2069/002-thumb.jpg","group":"","label":"nypd2"}]},{"id":"csi","title":"CSI: Miami","type":"Television","category":"Television","notes":"My assignment on CSI: Miami was pretty straightforward. I modeled, textured and lit the semi-truck in LightWave and created the custom texture maps in Photoshop.","match":["CSI: Miami"],"entries":[{"kind":"image","src":"assets/fxstation-gallery-media/csi/csi-001.jpg","thumb":"assets/fxstation-gallery-media/csi/csi-001-thumb.jpg","group":"","label":"CSI: Miami 001"},{"kind":"image","src":"assets/fxstation-gallery-media/csi/csi-002.jpg","thumb":"assets/fxstation-gallery-media/csi/csi-002-thumb.jpg","group":"","label":"CSI: Miami 002"},{"kind":"image","src":"assets/fxstation-gallery-media/csi/csi-003.jpg","thumb":"assets/fxstation-gallery-media/csi/csi-003-thumb.jpg","group":"","label":"CSI: Miami 003"},{"kind":"image","src":"assets/fxstation-gallery-media/csi/csi-004.jpg","thumb":"assets/fxstation-gallery-media/csi/csi-004-thumb.jpg","group":"","label":"CSI: Miami 004"},{"kind":"image","src":"assets/fxstation-gallery-media/csi/csi-005.jpg","thumb":"assets/fxstation-gallery-media/csi/csi-005-thumb.jpg","group":"","label":"CSI: Miami 005"},{"kind":"image","src":"assets/fxstation-gallery-media/csi/csi-006.jpg","thumb":"assets/fxstation-gallery-media/csi/csi-006-thumb.jpg","group":"","label":"CSI: Miami 006"}]},{"id":"husky","title":"Husky","type":"Commercials","category":"Commercials","notes":"The Husky commercial was another fun one. I got to build a pesticide truck that could transform and walk. I used LightWave for modeling, texturing and lighting, and Photoshop for the custom texture maps.","match":["Husky"],"entries":[{"kind":"image","src":"assets/fxstation-gallery-media/husky/husky-001.jpg","thumb":"assets/fxstation-gallery-media/husky/husky-001-thumb.jpg","group":"","label":"Husky 001"},{"kind":"image","src":"assets/fxstation-gallery-media/husky/husky-002.jpg","thumb":"assets/fxstation-gallery-media/husky/husky-002-thumb.jpg","group":"","label":"Husky 002"},{"kind":"image","src":"assets/fxstation-gallery-media/husky/husky-003.jpg","thumb":"assets/fxstation-gallery-media/husky/husky-003-thumb.jpg","group":"","label":"Husky 003"},{"kind":"image","src":"assets/fxstation-gallery-media/husky/husky-004.jpg","thumb":"assets/fxstation-gallery-media/husky/husky-004-thumb.jpg","group":"","label":"Husky 004"}]},{"id":"serenity","title":"Serenity","type":"Film","category":"Film & attractions","notes":"Working on Serenity was an amazing experience. I got to build several of the ships and vehicles for the film, starting with what I remember as the Mule, the vehicle the crew uses to escape the Reavers on an alien planet.\n\nFrom there, I moved on to modeling Big Red, one of the Reaver ships the crew faces in the finale, and its companion ship, the Galleon. My last assignment was to model one of the main escape pods used in the final battle.\n\nI used LightWave for modeling, texturing and lighting, and Photoshop to create the custom texture maps.","match":["Serenity"],"entries":[{"kind":"image","src":"assets/fxstation-gallery-media/serenity/serenity-001.jpg","thumb":"assets/fxstation-gallery-media/serenity/serenity-001-thumb.jpg","group":"","label":"Serenity 001"},{"kind":"image","src":"assets/fxstation-gallery-media/serenity/serenity-002.jpg","thumb":"assets/fxstation-gallery-media/serenity/serenity-002-thumb.jpg","group":"","label":"Serenity 002"},{"kind":"image","src":"assets/fxstation-gallery-media/serenity/serenity-003.jpg","thumb":"assets/fxstation-gallery-media/serenity/serenity-003-thumb.jpg","group":"","label":"Serenity 003"},{"kind":"image","src":"assets/fxstation-gallery-media/serenity/serenity-004.jpg","thumb":"assets/fxstation-gallery-media/serenity/serenity-004-thumb.jpg","group":"","label":"Serenity 004"},{"kind":"image","src":"assets/fxstation-gallery-media/serenity/serenity-005.jpg","thumb":"assets/fxstation-gallery-media/serenity/serenity-005-thumb.jpg","group":"","label":"Serenity 005"},{"kind":"image","src":"assets/fxstation-gallery-media/serenity/serenity-006.jpg","thumb":"assets/fxstation-gallery-media/serenity/serenity-006-thumb.jpg","group":"","label":"Serenity 006"},{"kind":"image","src":"assets/fxstation-gallery-media/serenity/serenity-007.jpg","thumb":"assets/fxstation-gallery-media/serenity/serenity-007-thumb.jpg","group":"","label":"Serenity 007"},{"kind":"image","src":"assets/fxstation-gallery-media/serenity/serenity-008.jpg","thumb":"assets/fxstation-gallery-media/serenity/serenity-008-thumb.jpg","group":"","label":"Serenity 008"},{"kind":"image","src":"assets/fxstation-gallery-media/serenity/serenity-009.jpg","thumb":"assets/fxstation-gallery-media/serenity/serenity-009-thumb.jpg","group":"","label":"Serenity 009"},{"kind":"image","src":"assets/fxstation-gallery-media/serenity/serenity-010.jpg","thumb":"assets/fxstation-gallery-media/serenity/serenity-010-thumb.jpg","group":"","label":"Serenity 010"},{"kind":"image","src":"assets/fxstation-gallery-media/serenity/serenity-011.jpg","thumb":"assets/fxstation-gallery-media/serenity/serenity-011-thumb.jpg","group":"","label":"Serenity 011"},{"kind":"image","src":"assets/fxstation-gallery-media/serenity/serenity-012.jpg","thumb":"assets/fxstation-gallery-media/serenity/serenity-012-thumb.jpg","group":"","label":"Serenity 012"},{"kind":"image","src":"assets/fxstation-gallery-media/serenity/serenity-013.jpg","thumb":"assets/fxstation-gallery-media/serenity/serenity-013-thumb.jpg","group":"","label":"Serenity 013"},{"kind":"image","src":"assets/fxstation-gallery-media/serenity/serenity-014.jpg","thumb":"assets/fxstation-gallery-media/serenity/serenity-014-thumb.jpg","group":"","label":"Serenity 014"},{"kind":"image","src":"assets/fxstation-gallery-media/serenity/serenity-015.jpg","thumb":"assets/fxstation-gallery-media/serenity/serenity-015-thumb.jpg","group":"","label":"Serenity 015"},{"kind":"video","src":"assets/fxstation-gallery-media/serenity/027.mp4","thumb":"assets/fxstation-gallery-media/serenity/027-thumb.jpg","group":"","label":"ser1mov"},{"kind":"video","src":"assets/fxstation-gallery-media/serenity/028.mp4","thumb":"assets/fxstation-gallery-media/serenity/028-thumb.jpg","group":"","label":"ser2"},{"kind":"video","src":"assets/fxstation-gallery-media/serenity/029.mp4","thumb":"assets/fxstation-gallery-media/serenity/029-thumb.jpg","group":"","label":"ser3"},{"kind":"video","src":"assets/fxstation-gallery-media/serenity/030.mp4","thumb":"assets/fxstation-gallery-media/serenity/030-thumb.jpg","group":"","label":"ser5"},{"kind":"video","src":"assets/fxstation-gallery-media/serenity/031.mp4","thumb":"assets/fxstation-gallery-media/serenity/031-thumb.jpg","group":"","label":"ser6"},{"kind":"video","src":"assets/fxstation-gallery-media/serenity/032.mp4","thumb":"assets/fxstation-gallery-media/serenity/032-thumb.jpg","group":"","label":"ser7"}]},{"id":"star-trek-the-experience","title":"Star Trek: The Experience (Las Vegas)","type":"Film","category":"Film & attractions","notes":"I had the opportunity to model the Klingon D7 for Star Trek: The Experience in Las Vegas. I believe the model was later shared with other productions.\n\nI used LightWave for modeling, texturing and lighting, and Photoshop to create the custom texture maps.","match":["Star Trek: The Experience (Las Vegas)"],"entries":[{"kind":"image","src":"assets/fxstation-gallery-media/star-trek-the-experience/star-trek-the-experience-001.jpg","thumb":"assets/fxstation-gallery-media/star-trek-the-experience/star-trek-the-experience-001-thumb.jpg","group":"","label":"Star Trek: The Experience (Las Vegas) 001"},{"kind":"image","src":"assets/fxstation-gallery-media/star-trek-the-experience/star-trek-the-experience-002.jpg","thumb":"assets/fxstation-gallery-media/star-trek-the-experience/star-trek-the-experience-002-thumb.jpg","group":"","label":"Star Trek: The Experience (Las Vegas) 002"},{"kind":"image","src":"assets/fxstation-gallery-media/star-trek-the-experience/star-trek-the-experience-003.jpg","thumb":"assets/fxstation-gallery-media/star-trek-the-experience/star-trek-the-experience-003-thumb.jpg","group":"","label":"Star Trek: The Experience (Las Vegas) 003"},{"kind":"image","src":"assets/fxstation-gallery-media/star-trek-the-experience/star-trek-the-experience-004.jpg","thumb":"assets/fxstation-gallery-media/star-trek-the-experience/star-trek-the-experience-004-thumb.jpg","group":"","label":"Star Trek: The Experience (Las Vegas) 004"},{"kind":"image","src":"assets/fxstation-gallery-media/star-trek-the-experience/star-trek-the-experience-005.jpg","thumb":"assets/fxstation-gallery-media/star-trek-the-experience/star-trek-the-experience-005-thumb.jpg","group":"","label":"Star Trek: The Experience (Las Vegas) 005"},{"kind":"image","src":"assets/fxstation-gallery-media/star-trek-the-experience/star-trek-the-experience-006.jpg","thumb":"assets/fxstation-gallery-media/star-trek-the-experience/star-trek-the-experience-006-thumb.jpg","group":"","label":"Star Trek: The Experience (Las Vegas) 006"},{"kind":"image","src":"assets/fxstation-gallery-media/star-trek-the-experience/star-trek-the-experience-007.jpg","thumb":"assets/fxstation-gallery-media/star-trek-the-experience/star-trek-the-experience-007-thumb.jpg","group":"","label":"Star Trek: The Experience (Las Vegas) 007"},{"kind":"image","src":"assets/fxstation-gallery-media/star-trek-the-experience/star-trek-the-experience-008.jpg","thumb":"assets/fxstation-gallery-media/star-trek-the-experience/star-trek-the-experience-008-thumb.jpg","group":"","label":"Star Trek: The Experience (Las Vegas) 008"},{"kind":"image","src":"assets/fxstation-gallery-media/star-trek-the-experience/star-trek-the-experience-009.jpg","thumb":"assets/fxstation-gallery-media/star-trek-the-experience/star-trek-the-experience-009-thumb.jpg","group":"","label":"Star Trek: The Experience (Las Vegas) 009"},{"kind":"image","src":"assets/fxstation-gallery-media/star-trek-the-experience/star-trek-the-experience-010.jpg","thumb":"assets/fxstation-gallery-media/star-trek-the-experience/star-trek-the-experience-010-thumb.jpg","group":"","label":"Star Trek: The Experience (Las Vegas) 010"},{"kind":"image","src":"assets/fxstation-gallery-media/star-trek-the-experience/star-trek-the-experience-011.jpg","thumb":"assets/fxstation-gallery-media/star-trek-the-experience/star-trek-the-experience-011-thumb.jpg","group":"","label":"Star Trek: The Experience (Las Vegas) 011"}]},{"id":"command-and-conquer","title":"Command and Conquer","type":"Games","category":"Games","notes":"I had a great time working on Command and Conquer for Electronic Arts. I got to model, texture and light everything from alien creatures and characters to military hardware and vehicles.","match":["Command and Conquer"],"entries":[{"kind":"image","src":"assets/fxstation-gallery-media/command-and-conquer/command-and-conquer-001.jpg","thumb":"assets/fxstation-gallery-media/command-and-conquer/command-and-conquer-001-thumb.jpg","group":"","label":"Command and Conquer 001"},{"kind":"image","src":"assets/fxstation-gallery-media/command-and-conquer/command-and-conquer-002.jpg","thumb":"assets/fxstation-gallery-media/command-and-conquer/command-and-conquer-002-thumb.jpg","group":"","label":"Command and Conquer 002"},{"kind":"image","src":"assets/fxstation-gallery-media/command-and-conquer/command-and-conquer-003.jpg","thumb":"assets/fxstation-gallery-media/command-and-conquer/command-and-conquer-003-thumb.jpg","group":"","label":"Command and Conquer 003"},{"kind":"image","src":"assets/fxstation-gallery-media/command-and-conquer/command-and-conquer-004.jpg","thumb":"assets/fxstation-gallery-media/command-and-conquer/command-and-conquer-004-thumb.jpg","group":"","label":"Command and Conquer 004"},{"kind":"image","src":"assets/fxstation-gallery-media/command-and-conquer/command-and-conquer-005.jpg","thumb":"assets/fxstation-gallery-media/command-and-conquer/command-and-conquer-005-thumb.jpg","group":"","label":"Command and Conquer 005"},{"kind":"image","src":"assets/fxstation-gallery-media/command-and-conquer/command-and-conquer-006.jpg","thumb":"assets/fxstation-gallery-media/command-and-conquer/command-and-conquer-006-thumb.jpg","group":"","label":"Command and Conquer 006"},{"kind":"image","src":"assets/fxstation-gallery-media/command-and-conquer/command-and-conquer-007.jpg","thumb":"assets/fxstation-gallery-media/command-and-conquer/command-and-conquer-007-thumb.jpg","group":"","label":"Command and Conquer 007"},{"kind":"image","src":"assets/fxstation-gallery-media/command-and-conquer/command-and-conquer-008.jpg","thumb":"assets/fxstation-gallery-media/command-and-conquer/command-and-conquer-008-thumb.jpg","group":"","label":"Command and Conquer 008"},{"kind":"image","src":"assets/fxstation-gallery-media/command-and-conquer/command-and-conquer-009.jpg","thumb":"assets/fxstation-gallery-media/command-and-conquer/command-and-conquer-009-thumb.jpg","group":"","label":"Command and Conquer 009"},{"kind":"image","src":"assets/fxstation-gallery-media/command-and-conquer/command-and-conquer-010.jpg","thumb":"assets/fxstation-gallery-media/command-and-conquer/command-and-conquer-010-thumb.jpg","group":"","label":"Command and Conquer 010"},{"kind":"image","src":"assets/fxstation-gallery-media/command-and-conquer/command-and-conquer-011.jpg","thumb":"assets/fxstation-gallery-media/command-and-conquer/command-and-conquer-011-thumb.jpg","group":"","label":"Command and Conquer 011"},{"kind":"image","src":"assets/fxstation-gallery-media/command-and-conquer/command-and-conquer-012.jpg","thumb":"assets/fxstation-gallery-media/command-and-conquer/command-and-conquer-012-thumb.jpg","group":"","label":"Command and Conquer 012"},{"kind":"image","src":"assets/fxstation-gallery-media/command-and-conquer/command-and-conquer-013.jpg","thumb":"assets/fxstation-gallery-media/command-and-conquer/command-and-conquer-013-thumb.jpg","group":"","label":"Command and Conquer 013"},{"kind":"image","src":"assets/fxstation-gallery-media/command-and-conquer/command-and-conquer-014.jpg","thumb":"assets/fxstation-gallery-media/command-and-conquer/command-and-conquer-014-thumb.jpg","group":"","label":"Command and Conquer 014"},{"kind":"image","src":"assets/fxstation-gallery-media/command-and-conquer/command-and-conquer-015.jpg","thumb":"assets/fxstation-gallery-media/command-and-conquer/command-and-conquer-015-thumb.jpg","group":"","label":"Command and Conquer 015"},{"kind":"image","src":"assets/fxstation-gallery-media/command-and-conquer/command-and-conquer-016.jpg","thumb":"assets/fxstation-gallery-media/command-and-conquer/command-and-conquer-016-thumb.jpg","group":"","label":"Command and Conquer 016"},{"kind":"image","src":"assets/fxstation-gallery-media/command-and-conquer/command-and-conquer-017.jpg","thumb":"assets/fxstation-gallery-media/command-and-conquer/command-and-conquer-017-thumb.jpg","group":"","label":"Command and Conquer 017"},{"kind":"image","src":"assets/fxstation-gallery-media/command-and-conquer/command-and-conquer-018.jpg","thumb":"assets/fxstation-gallery-media/command-and-conquer/command-and-conquer-018-thumb.jpg","group":"","label":"Command and Conquer 018"}]},{"id":"tiberium","title":"Tiberium","type":"Games","category":"Games","notes":"Tiberium was another project I worked on for Electronic Arts. I modeled, textured and lit the soldier, his armor and his weapons in LightWave. I used Photoshop to create the custom texture maps.","match":["Tiberium"],"entries":[{"kind":"image","src":"assets/fxstation-gallery-media/tiberium/tiberium-001.jpg","thumb":"assets/fxstation-gallery-media/tiberium/tiberium-001-thumb.jpg","group":"","label":"Tiberium 001"},{"kind":"image","src":"assets/fxstation-gallery-media/tiberium/tiberium-002.jpg","thumb":"assets/fxstation-gallery-media/tiberium/tiberium-002-thumb.jpg","group":"","label":"Tiberium 002"},{"kind":"image","src":"assets/fxstation-gallery-media/tiberium/tiberium-003.jpg","thumb":"assets/fxstation-gallery-media/tiberium/tiberium-003-thumb.jpg","group":"","label":"Tiberium 003"},{"kind":"image","src":"assets/fxstation-gallery-media/tiberium/tiberium-004.jpg","thumb":"assets/fxstation-gallery-media/tiberium/tiberium-004-thumb.jpg","group":"","label":"Tiberium 004"},{"kind":"image","src":"assets/fxstation-gallery-media/tiberium/tiberium-005.jpg","thumb":"assets/fxstation-gallery-media/tiberium/tiberium-005-thumb.jpg","group":"","label":"Tiberium 005"},{"kind":"video","src":"assets/fxstation-gallery-media/tiberium/017.mp4","thumb":"assets/fxstation-gallery-media/tiberium/017-thumb.jpg","group":"","label":"vegaspin"}]},{"id":"twisted-metal","title":"Twisted Metal: Black Cinematics","type":"Games","category":"Games","notes":"I modeled, textured and lit several environments for the cinematics in Twisted Metal: Black. I used LightWave for the 3D work and Photoshop to create the custom texture maps.\n\nThe darker tone was a change of pace from my usual work, but I had a lot of fun with it.","match":["Twisted Metal: Black Cinematics"],"entries":[{"kind":"image","src":"assets/fxstation-gallery-media/twisted-metal/twisted-metal-001.jpg","thumb":"assets/fxstation-gallery-media/twisted-metal/twisted-metal-001-thumb.jpg","group":"","label":"Twisted Metal: Black Cinematics 001"},{"kind":"image","src":"assets/fxstation-gallery-media/twisted-metal/twisted-metal-002.jpg","thumb":"assets/fxstation-gallery-media/twisted-metal/twisted-metal-002-thumb.jpg","group":"","label":"Twisted Metal: Black Cinematics 002"},{"kind":"image","src":"assets/fxstation-gallery-media/twisted-metal/twisted-metal-003.jpg","thumb":"assets/fxstation-gallery-media/twisted-metal/twisted-metal-003-thumb.jpg","group":"","label":"Twisted Metal: Black Cinematics 003"},{"kind":"image","src":"assets/fxstation-gallery-media/twisted-metal/twisted-metal-004.jpg","thumb":"assets/fxstation-gallery-media/twisted-metal/twisted-metal-004-thumb.jpg","group":"","label":"Twisted Metal: Black Cinematics 004"},{"kind":"image","src":"assets/fxstation-gallery-media/twisted-metal/twisted-metal-005.jpg","thumb":"assets/fxstation-gallery-media/twisted-metal/twisted-metal-005-thumb.jpg","group":"","label":"Twisted Metal: Black Cinematics 005"},{"kind":"image","src":"assets/fxstation-gallery-media/twisted-metal/twisted-metal-006.jpg","thumb":"assets/fxstation-gallery-media/twisted-metal/twisted-metal-006-thumb.jpg","group":"","label":"Twisted Metal: Black Cinematics 006"},{"kind":"image","src":"assets/fxstation-gallery-media/twisted-metal/twisted-metal-007.jpg","thumb":"assets/fxstation-gallery-media/twisted-metal/twisted-metal-007-thumb.jpg","group":"","label":"Twisted Metal: Black Cinematics 007"},{"kind":"image","src":"assets/fxstation-gallery-media/twisted-metal/twisted-metal-008.jpg","thumb":"assets/fxstation-gallery-media/twisted-metal/twisted-metal-008-thumb.jpg","group":"","label":"Twisted Metal: Black Cinematics 008"},{"kind":"image","src":"assets/fxstation-gallery-media/twisted-metal/twisted-metal-009.jpg","thumb":"assets/fxstation-gallery-media/twisted-metal/twisted-metal-009-thumb.jpg","group":"","label":"Twisted Metal: Black Cinematics 009"},{"kind":"image","src":"assets/fxstation-gallery-media/twisted-metal/twisted-metal-010.jpg","thumb":"assets/fxstation-gallery-media/twisted-metal/twisted-metal-010-thumb.jpg","group":"","label":"Twisted Metal: Black Cinematics 010"}]},{"id":"aerosmith-fly-away-from-here","title":"Fly Away from Here — Aerosmith","type":"Music videos","category":"Music videos","notes":"Working on Aerosmith’s “Fly Away from Here” was an extremely cool gig. I got to model, texture and light the futuristic city, several of the robots and the environments where the band performed.\n\nI used LightWave for modeling and texturing, and Photoshop to create the custom texture maps.","match":["Fly Away from Here — Aerosmith"],"entries":[{"kind":"image","src":"assets/fxstation-gallery-media/aerosmith-fly-away-from-here/aerosmith-fly-away-from-here-001.jpg","thumb":"assets/fxstation-gallery-media/aerosmith-fly-away-from-here/aerosmith-fly-away-from-here-001-thumb.jpg","group":"","label":"Fly Away from Here — Aerosmith 001"},{"kind":"image","src":"assets/fxstation-gallery-media/aerosmith-fly-away-from-here/aerosmith-fly-away-from-here-002.jpg","thumb":"assets/fxstation-gallery-media/aerosmith-fly-away-from-here/aerosmith-fly-away-from-here-002-thumb.jpg","group":"","label":"Fly Away from Here — Aerosmith 002"},{"kind":"image","src":"assets/fxstation-gallery-media/aerosmith-fly-away-from-here/aerosmith-fly-away-from-here-003.jpg","thumb":"assets/fxstation-gallery-media/aerosmith-fly-away-from-here/aerosmith-fly-away-from-here-003-thumb.jpg","group":"","label":"Fly Away from Here — Aerosmith 003"},{"kind":"image","src":"assets/fxstation-gallery-media/aerosmith-fly-away-from-here/aerosmith-fly-away-from-here-004.jpg","thumb":"assets/fxstation-gallery-media/aerosmith-fly-away-from-here/aerosmith-fly-away-from-here-004-thumb.jpg","group":"","label":"Fly Away from Here — Aerosmith 004"},{"kind":"image","src":"assets/fxstation-gallery-media/aerosmith-fly-away-from-here/aerosmith-fly-away-from-here-005.jpg","thumb":"assets/fxstation-gallery-media/aerosmith-fly-away-from-here/aerosmith-fly-away-from-here-005-thumb.jpg","group":"","label":"Fly Away from Here — Aerosmith 005"},{"kind":"image","src":"assets/fxstation-gallery-media/aerosmith-fly-away-from-here/aerosmith-fly-away-from-here-006.jpg","thumb":"assets/fxstation-gallery-media/aerosmith-fly-away-from-here/aerosmith-fly-away-from-here-006-thumb.jpg","group":"","label":"Fly Away from Here — Aerosmith 006"},{"kind":"image","src":"assets/fxstation-gallery-media/aerosmith-fly-away-from-here/aerosmith-fly-away-from-here-007.jpg","thumb":"assets/fxstation-gallery-media/aerosmith-fly-away-from-here/aerosmith-fly-away-from-here-007-thumb.jpg","group":"","label":"Fly Away from Here — Aerosmith 007"},{"kind":"image","src":"assets/fxstation-gallery-media/aerosmith-fly-away-from-here/aerosmith-fly-away-from-here-008.jpg","thumb":"assets/fxstation-gallery-media/aerosmith-fly-away-from-here/aerosmith-fly-away-from-here-008-thumb.jpg","group":"","label":"Fly Away from Here — Aerosmith 008"},{"kind":"image","src":"assets/fxstation-gallery-media/aerosmith-fly-away-from-here/aerosmith-fly-away-from-here-009.jpg","thumb":"assets/fxstation-gallery-media/aerosmith-fly-away-from-here/aerosmith-fly-away-from-here-009-thumb.jpg","group":"","label":"Fly Away from Here — Aerosmith 009"},{"kind":"image","src":"assets/fxstation-gallery-media/aerosmith-fly-away-from-here/aerosmith-fly-away-from-here-010.jpg","thumb":"assets/fxstation-gallery-media/aerosmith-fly-away-from-here/aerosmith-fly-away-from-here-010-thumb.jpg","group":"","label":"Fly Away from Here — Aerosmith 010"},{"kind":"image","src":"assets/fxstation-gallery-media/aerosmith-fly-away-from-here/aerosmith-fly-away-from-here-011.jpg","thumb":"assets/fxstation-gallery-media/aerosmith-fly-away-from-here/aerosmith-fly-away-from-here-011-thumb.jpg","group":"","label":"Fly Away from Here — Aerosmith 011"},{"kind":"image","src":"assets/fxstation-gallery-media/aerosmith-fly-away-from-here/aerosmith-fly-away-from-here-012.jpg","thumb":"assets/fxstation-gallery-media/aerosmith-fly-away-from-here/aerosmith-fly-away-from-here-012-thumb.jpg","group":"","label":"Fly Away from Here — Aerosmith 012"},{"kind":"image","src":"assets/fxstation-gallery-media/aerosmith-fly-away-from-here/aerosmith-fly-away-from-here-013.jpg","thumb":"assets/fxstation-gallery-media/aerosmith-fly-away-from-here/aerosmith-fly-away-from-here-013-thumb.jpg","group":"","label":"Fly Away from Here — Aerosmith 013"},{"kind":"image","src":"assets/fxstation-gallery-media/aerosmith-fly-away-from-here/aerosmith-fly-away-from-here-014.jpg","thumb":"assets/fxstation-gallery-media/aerosmith-fly-away-from-here/aerosmith-fly-away-from-here-014-thumb.jpg","group":"","label":"Fly Away from Here — Aerosmith 014"},{"kind":"image","src":"assets/fxstation-gallery-media/aerosmith-fly-away-from-here/aerosmith-fly-away-from-here-015.jpg","thumb":"assets/fxstation-gallery-media/aerosmith-fly-away-from-here/aerosmith-fly-away-from-here-015-thumb.jpg","group":"","label":"Fly Away from Here — Aerosmith 015"},{"kind":"image","src":"assets/fxstation-gallery-media/aerosmith-fly-away-from-here/aerosmith-fly-away-from-here-016.jpg","thumb":"assets/fxstation-gallery-media/aerosmith-fly-away-from-here/aerosmith-fly-away-from-here-016-thumb.jpg","group":"","label":"Fly Away from Here — Aerosmith 016"},{"kind":"image","src":"assets/fxstation-gallery-media/aerosmith-fly-away-from-here/aerosmith-fly-away-from-here-017.jpg","thumb":"assets/fxstation-gallery-media/aerosmith-fly-away-from-here/aerosmith-fly-away-from-here-017-thumb.jpg","group":"","label":"Fly Away from Here — Aerosmith 017"}]},{"id":"linkin-park","title":"Points of Authority — Linkin Park","type":"Music videos","category":"Music videos","notes":"I had a lot of fun working on Linkin Park’s “Points of Authority” video. I modeled, textured and lit several of the armored characters in NewTek’s LightWave and created the custom texture maps in Photoshop.","match":["Points of Authority — Linkin Park"],"entries":[{"kind":"image","src":"assets/fxstation-gallery-media/linkin-park/linkin-park-001.jpg","thumb":"assets/fxstation-gallery-media/linkin-park/linkin-park-001-thumb.jpg","group":"","label":"Points of Authority — Linkin Park 001"},{"kind":"image","src":"assets/fxstation-gallery-media/linkin-park/linkin-park-002.jpg","thumb":"assets/fxstation-gallery-media/linkin-park/linkin-park-002-thumb.jpg","group":"","label":"Points of Authority — Linkin Park 002"},{"kind":"image","src":"assets/fxstation-gallery-media/linkin-park/linkin-park-003.jpg","thumb":"assets/fxstation-gallery-media/linkin-park/linkin-park-003-thumb.jpg","group":"","label":"Points of Authority — Linkin Park 003"},{"kind":"image","src":"assets/fxstation-gallery-media/linkin-park/linkin-park-004.jpg","thumb":"assets/fxstation-gallery-media/linkin-park/linkin-park-004-thumb.jpg","group":"","label":"Points of Authority — Linkin Park 004"}]},{"id":"burden","title":"Burden","type":"Prototypes","category":"Other projects & prototypes","notes":"Burden was a low-budget production I helped out on. I modeled, textured and lit the spacecraft in LightWave and created the custom texture maps in Photoshop.","match":["Burden"],"entries":[{"kind":"image","src":"assets/fxstation-gallery-media/burden/burden-001.jpg","thumb":"assets/fxstation-gallery-media/burden/burden-001-thumb.jpg","group":"","label":"Burden 001"},{"kind":"image","src":"assets/fxstation-gallery-media/burden/burden-002.jpg","thumb":"assets/fxstation-gallery-media/burden/burden-002-thumb.jpg","group":"","label":"Burden 002"}]},{"id":"heavy-gear","title":"Heavy Gear","type":"Prototypes","category":"Other projects & prototypes","notes":"While I was at Foundation Imaging, we put together a demo reel to pitch for the Heavy Gear series. My assignment was to build the two mechs featured in the pitch, the Hunter and the Jaeger.\n\nI worked from concept drawings for both mechs and designed their rifles and grenade launchers. I modeled and rigged the units in LightWave 3D, where I also set up the lighting and applied the textures I’d painted by hand in Photoshop.\n\nI spent about two to three weeks on the project before handing the mechs over to our animation team. The show ultimately went to another studio in Canada, but I had a lot of fun building those two machines and loved the reel our team put together.","match":["Heavy Gear"],"entries":[{"kind":"image","src":"assets/fxstation-gallery-media/heavy-gear/heavy-gear-001.jpg","thumb":"assets/fxstation-gallery-media/heavy-gear/heavy-gear-001-thumb.jpg","group":"","label":"Heavy Gear 001"},{"kind":"image","src":"assets/fxstation-gallery-media/heavy-gear/heavy-gear-002.jpg","thumb":"assets/fxstation-gallery-media/heavy-gear/heavy-gear-002-thumb.jpg","group":"","label":"Heavy Gear 002"},{"kind":"image","src":"assets/fxstation-gallery-media/heavy-gear/heavy-gear-003.jpg","thumb":"assets/fxstation-gallery-media/heavy-gear/heavy-gear-003-thumb.jpg","group":"","label":"Heavy Gear 003"},{"kind":"image","src":"assets/fxstation-gallery-media/heavy-gear/heavy-gear-004.jpg","thumb":"assets/fxstation-gallery-media/heavy-gear/heavy-gear-004-thumb.jpg","group":"","label":"Heavy Gear 004"},{"kind":"image","src":"assets/fxstation-gallery-media/heavy-gear/heavy-gear-005.jpg","thumb":"assets/fxstation-gallery-media/heavy-gear/heavy-gear-005-thumb.jpg","group":"","label":"Heavy Gear 005"},{"kind":"image","src":"assets/fxstation-gallery-media/heavy-gear/heavy-gear-006.jpg","thumb":"assets/fxstation-gallery-media/heavy-gear/heavy-gear-006-thumb.jpg","group":"","label":"Heavy Gear 006"},{"kind":"image","src":"assets/fxstation-gallery-media/heavy-gear/heavy-gear-007.jpg","thumb":"assets/fxstation-gallery-media/heavy-gear/heavy-gear-007-thumb.jpg","group":"","label":"Heavy Gear 007"},{"kind":"image","src":"assets/fxstation-gallery-media/heavy-gear/heavy-gear-008.jpg","thumb":"assets/fxstation-gallery-media/heavy-gear/heavy-gear-008-thumb.jpg","group":"","label":"Heavy Gear 008"},{"kind":"image","src":"assets/fxstation-gallery-media/heavy-gear/heavy-gear-009.jpg","thumb":"assets/fxstation-gallery-media/heavy-gear/heavy-gear-009-thumb.jpg","group":"","label":"Heavy Gear 009"},{"kind":"image","src":"assets/fxstation-gallery-media/heavy-gear/heavy-gear-010.jpg","thumb":"assets/fxstation-gallery-media/heavy-gear/heavy-gear-010-thumb.jpg","group":"","label":"Heavy Gear 010"},{"kind":"image","src":"assets/fxstation-gallery-media/heavy-gear/heavy-gear-011.jpg","thumb":"assets/fxstation-gallery-media/heavy-gear/heavy-gear-011-thumb.jpg","group":"","label":"Heavy Gear 011"},{"kind":"image","src":"assets/fxstation-gallery-media/heavy-gear/heavy-gear-012.jpg","thumb":"assets/fxstation-gallery-media/heavy-gear/heavy-gear-012-thumb.jpg","group":"","label":"Heavy Gear 012"}]},{"id":"last-star-fighter","title":"The Last Starfighter","type":"Prototypes","category":"Other projects & prototypes","notes":"I built this prototype of the original Gunstar for a possible reboot of The Last Starfighter. My friend Emile Edwin Smith and I had worked together on a lot of productions at Foundation Imaging and Zoic Studios, as well as on independent contract projects. We’ve always worked well together, so it was a pleasure to build this one for him.\n\nI modeled the entire ship in NewTek’s LightWave 3D and created all the textures in Photoshop. I’m not sure what became of the reboot, but I had a lot of fun revisiting the original design.","match":["The Last Starfighter"],"entries":[{"kind":"image","src":"assets/fxstation-gallery-media/last-star-fighter/last-star-fighter-001.jpg","thumb":"assets/fxstation-gallery-media/last-star-fighter/last-star-fighter-001-thumb.jpg","group":"","label":"The Last Starfighter 001"},{"kind":"image","src":"assets/fxstation-gallery-media/last-star-fighter/last-star-fighter-002.jpg","thumb":"assets/fxstation-gallery-media/last-star-fighter/last-star-fighter-002-thumb.jpg","group":"","label":"The Last Starfighter 002"},{"kind":"image","src":"assets/fxstation-gallery-media/last-star-fighter/last-star-fighter-003.jpg","thumb":"assets/fxstation-gallery-media/last-star-fighter/last-star-fighter-003-thumb.jpg","group":"","label":"The Last Starfighter 003"},{"kind":"image","src":"assets/fxstation-gallery-media/last-star-fighter/last-star-fighter-004.jpg","thumb":"assets/fxstation-gallery-media/last-star-fighter/last-star-fighter-004-thumb.jpg","group":"","label":"The Last Starfighter 004"},{"kind":"image","src":"assets/fxstation-gallery-media/last-star-fighter/last-star-fighter-005.jpg","thumb":"assets/fxstation-gallery-media/last-star-fighter/last-star-fighter-005-thumb.jpg","group":"","label":"The Last Starfighter 005"}]},{"id":"mech-warrior","title":"Mech Warrior","type":"Prototypes","category":"Other projects & prototypes","notes":"I got to design and build several mechs for a demo reel we put together to pitch a Mech Warrior pilot. I dabble in organic modeling, but hard-surface design and modeling are my specialty, so this was a particularly fun assignment.\n\nI built all the mechs in LightWave 3D and painted the textures in Photoshop. I’m not sure the project ever made it past the demo reel.","match":["Mech Warrior"],"entries":[{"kind":"image","src":"assets/fxstation-gallery-media/mech-warrior/mech-warrior-001.jpg","thumb":"assets/fxstation-gallery-media/mech-warrior/mech-warrior-001-thumb.jpg","group":"","label":"Mech Warrior 001"},{"kind":"image","src":"assets/fxstation-gallery-media/mech-warrior/mech-warrior-002.jpg","thumb":"assets/fxstation-gallery-media/mech-warrior/mech-warrior-002-thumb.jpg","group":"","label":"Mech Warrior 002"},{"kind":"image","src":"assets/fxstation-gallery-media/mech-warrior/mech-warrior-003.jpg","thumb":"assets/fxstation-gallery-media/mech-warrior/mech-warrior-003-thumb.jpg","group":"","label":"Mech Warrior 003"},{"kind":"image","src":"assets/fxstation-gallery-media/mech-warrior/mech-warrior-004.jpg","thumb":"assets/fxstation-gallery-media/mech-warrior/mech-warrior-004-thumb.jpg","group":"","label":"Mech Warrior 004"},{"kind":"image","src":"assets/fxstation-gallery-media/mech-warrior/mech-warrior-005.jpg","thumb":"assets/fxstation-gallery-media/mech-warrior/mech-warrior-005-thumb.jpg","group":"","label":"Mech Warrior 005"},{"kind":"image","src":"assets/fxstation-gallery-media/mech-warrior/mech-warrior-006.jpg","thumb":"assets/fxstation-gallery-media/mech-warrior/mech-warrior-006-thumb.jpg","group":"","label":"Mech Warrior 006"},{"kind":"image","src":"assets/fxstation-gallery-media/mech-warrior/mech-warrior-007.jpg","thumb":"assets/fxstation-gallery-media/mech-warrior/mech-warrior-007-thumb.jpg","group":"","label":"Mech Warrior 007"},{"kind":"image","src":"assets/fxstation-gallery-media/mech-warrior/mech-warrior-008.jpg","thumb":"assets/fxstation-gallery-media/mech-warrior/mech-warrior-008-thumb.jpg","group":"","label":"Mech Warrior 008"},{"kind":"image","src":"assets/fxstation-gallery-media/mech-warrior/mech-warrior-009.jpg","thumb":"assets/fxstation-gallery-media/mech-warrior/mech-warrior-009-thumb.jpg","group":"","label":"Mech Warrior 009"},{"kind":"image","src":"assets/fxstation-gallery-media/mech-warrior/mech-warrior-010.jpg","thumb":"assets/fxstation-gallery-media/mech-warrior/mech-warrior-010-thumb.jpg","group":"","label":"Mech Warrior 010"},{"kind":"image","src":"assets/fxstation-gallery-media/mech-warrior/mech-warrior-011.jpg","thumb":"assets/fxstation-gallery-media/mech-warrior/mech-warrior-011-thumb.jpg","group":"","label":"Mech Warrior 011"}]},{"id":"mini-cooper-r50-transformer","title":"Mini Cooper R50 Transformer","type":"Print","category":"Print & web","notes":"Around the time the first Transformers movie was coming out, an ad agency we were working with asked me to design a Mini Cooper that could transform into a robot. It was part of a viral campaign for Mini Cooper, with plans for four giant billboards across the country. The robot ended up in Times Square, and I believe there were billboards in Los Angeles as well.\n\nI built the robot in LightWave and painted the textures in Photoshop. The name R50 Transformer came from my final revision of the robot. It took me 50 iterations to get there, and the name stuck.\n\nI had a lot of fun working out how to turn a Mini Cooper into a robot. It was an unusual assignment at the time. These days, I see transforming robots everywhere.","match":["Mini Cooper Robot Ad Campaign"],"entries":[{"kind":"image","src":"assets/fxstation-gallery-media/mini-cooper-r50-transformer/mini-cooper-r50-transformer-001.jpg","thumb":"assets/fxstation-gallery-media/mini-cooper-r50-transformer/mini-cooper-r50-transformer-001-thumb.jpg","group":"","label":"Mini Cooper R50 Transformer 001"},{"kind":"image","src":"assets/fxstation-gallery-media/mini-cooper-r50-transformer/mini-cooper-r50-transformer-002.jpg","thumb":"assets/fxstation-gallery-media/mini-cooper-r50-transformer/mini-cooper-r50-transformer-002-thumb.jpg","group":"","label":"Mini Cooper R50 Transformer 002"},{"kind":"image","src":"assets/fxstation-gallery-media/mini-cooper-r50-transformer/mini-cooper-r50-transformer-003.jpg","thumb":"assets/fxstation-gallery-media/mini-cooper-r50-transformer/mini-cooper-r50-transformer-003-thumb.jpg","group":"","label":"Mini Cooper R50 Transformer 003"},{"kind":"image","src":"assets/fxstation-gallery-media/mini-cooper-r50-transformer/mini-cooper-r50-transformer-004.jpg","thumb":"assets/fxstation-gallery-media/mini-cooper-r50-transformer/mini-cooper-r50-transformer-004-thumb.jpg","group":"","label":"Mini Cooper R50 Transformer 004"},{"kind":"image","src":"assets/fxstation-gallery-media/mini-cooper-r50-transformer/mini-cooper-r50-transformer-005.jpg","thumb":"assets/fxstation-gallery-media/mini-cooper-r50-transformer/mini-cooper-r50-transformer-005-thumb.jpg","group":"","label":"Mini Cooper R50 Transformer 005"},{"kind":"image","src":"assets/fxstation-gallery-media/mini-cooper-r50-transformer/mini-cooper-r50-transformer-006.jpg","thumb":"assets/fxstation-gallery-media/mini-cooper-r50-transformer/mini-cooper-r50-transformer-006-thumb.jpg","group":"","label":"Mini Cooper R50 Transformer 006"},{"kind":"image","src":"assets/fxstation-gallery-media/mini-cooper-r50-transformer/mini-cooper-r50-transformer-007.jpg","thumb":"assets/fxstation-gallery-media/mini-cooper-r50-transformer/mini-cooper-r50-transformer-007-thumb.jpg","group":"","label":"Mini Cooper R50 Transformer 007"},{"kind":"image","src":"assets/fxstation-gallery-media/mini-cooper-r50-transformer/mini-cooper-r50-transformer-008.jpg","thumb":"assets/fxstation-gallery-media/mini-cooper-r50-transformer/mini-cooper-r50-transformer-008-thumb.jpg","group":"","label":"Mini Cooper R50 Transformer 008"},{"kind":"image","src":"assets/fxstation-gallery-media/mini-cooper-r50-transformer/mini-cooper-r50-transformer-009.jpg","thumb":"assets/fxstation-gallery-media/mini-cooper-r50-transformer/mini-cooper-r50-transformer-009-thumb.jpg","group":"","label":"Mini Cooper R50 Transformer 009"},{"kind":"image","src":"assets/fxstation-gallery-media/mini-cooper-r50-transformer/mini-cooper-r50-transformer-010.jpg","thumb":"assets/fxstation-gallery-media/mini-cooper-r50-transformer/mini-cooper-r50-transformer-010-thumb.jpg","group":"","label":"Mini Cooper R50 Transformer 010"},{"kind":"image","src":"assets/fxstation-gallery-media/mini-cooper-r50-transformer/mini-cooper-r50-transformer-011.jpg","thumb":"assets/fxstation-gallery-media/mini-cooper-r50-transformer/mini-cooper-r50-transformer-011-thumb.jpg","group":"","label":"Mini Cooper R50 Transformer 011"}]},{"id":"dresden","title":"The Dresden Files","type":"Television","category":"Television","notes":"I was working with Sundog, a Canadian studio, when The Dresden Files was getting underway. As I recall, I was just wrapping up my work on Odyssey 5.\n\nI designed cityscapes and landscapes to serve as backdrops for live-action footage. I also designed a demon that appeared in the show.\n\nI did most of the 3D work and texturing in LightWave, using Photoshop to paint texture details by hand where needed. I believe the team animated the demon in Maya.","match":["The Dresden Files"],"entries":[{"kind":"image","src":"assets/fxstation-gallery-media/dresden/dresden-001.jpg","thumb":"assets/fxstation-gallery-media/dresden/dresden-001-thumb.jpg","group":"","label":"The Dresden Files 001"},{"kind":"image","src":"assets/fxstation-gallery-media/dresden/dresden-002.jpg","thumb":"assets/fxstation-gallery-media/dresden/dresden-002-thumb.jpg","group":"","label":"The Dresden Files 002"},{"kind":"image","src":"assets/fxstation-gallery-media/dresden/dresden-003.jpg","thumb":"assets/fxstation-gallery-media/dresden/dresden-003-thumb.jpg","group":"","label":"The Dresden Files 003"},{"kind":"image","src":"assets/fxstation-gallery-media/dresden/dresden-004.jpg","thumb":"assets/fxstation-gallery-media/dresden/dresden-004-thumb.jpg","group":"","label":"The Dresden Files 004"},{"kind":"video","src":"assets/fxstation-gallery-media/dresden/004.mp4","thumb":"assets/fxstation-gallery-media/dresden/004-thumb.jpg","group":"","label":"DRES_city_jan_25"},{"kind":"video","src":"assets/fxstation-gallery-media/dresden/005.mp4","thumb":"assets/fxstation-gallery-media/dresden/005-thumb.jpg","group":"","label":"dresden1"}]},{"id":"andromeda","title":"Andromeda","type":"Television","category":"Television","notes":"I was working at Sundog when I had the opportunity to join the fourth season of Andromeda. I modeled, textured and lit several of the ships in LightWave and created the custom texture maps in Photoshop.","match":["Andromeda, Season 4"],"entries":[{"kind":"image","src":"assets/fxstation-gallery-media/andromeda/ambassador-001.jpg","thumb":"assets/fxstation-gallery-media/andromeda/ambassador-001-thumb.jpg","group":"Ambassador","label":"Ambassador 001"},{"kind":"image","src":"assets/fxstation-gallery-media/andromeda/ambassador-002.jpg","thumb":"assets/fxstation-gallery-media/andromeda/ambassador-002-thumb.jpg","group":"Ambassador","label":"Ambassador 002"},{"kind":"image","src":"assets/fxstation-gallery-media/andromeda/ascendant-001.jpg","thumb":"assets/fxstation-gallery-media/andromeda/ascendant-001-thumb.jpg","group":"Ascendant","label":"Ascendant 001"},{"kind":"image","src":"assets/fxstation-gallery-media/andromeda/ascendant-002.jpg","thumb":"assets/fxstation-gallery-media/andromeda/ascendant-002-thumb.jpg","group":"Ascendant","label":"Ascendant 002"},{"kind":"image","src":"assets/fxstation-gallery-media/andromeda/ascendant-003.jpg","thumb":"assets/fxstation-gallery-media/andromeda/ascendant-003-thumb.jpg","group":"Ascendant","label":"Ascendant 003"},{"kind":"image","src":"assets/fxstation-gallery-media/andromeda/ascendant-004.jpg","thumb":"assets/fxstation-gallery-media/andromeda/ascendant-004-thumb.jpg","group":"Ascendant","label":"Ascendant 004"},{"kind":"image","src":"assets/fxstation-gallery-media/andromeda/ascendant-005.jpg","thumb":"assets/fxstation-gallery-media/andromeda/ascendant-005-thumb.jpg","group":"Ascendant","label":"Ascendant 005"},{"kind":"image","src":"assets/fxstation-gallery-media/andromeda/ascendant-006.jpg","thumb":"assets/fxstation-gallery-media/andromeda/ascendant-006-thumb.jpg","group":"Ascendant","label":"Ascendant 006"},{"kind":"image","src":"assets/fxstation-gallery-media/andromeda/magog-001.jpg","thumb":"assets/fxstation-gallery-media/andromeda/magog-001-thumb.jpg","group":"Magog","label":"Magog 001"},{"kind":"image","src":"assets/fxstation-gallery-media/andromeda/magog-002.jpg","thumb":"assets/fxstation-gallery-media/andromeda/magog-002-thumb.jpg","group":"Magog","label":"Magog 002"},{"kind":"image","src":"assets/fxstation-gallery-media/andromeda/otaku-maru-001.jpg","thumb":"assets/fxstation-gallery-media/andromeda/otaku-maru-001-thumb.jpg","group":"Otaku Maru","label":"Otaku Maru 001"},{"kind":"image","src":"assets/fxstation-gallery-media/andromeda/otaku-maru-002.jpg","thumb":"assets/fxstation-gallery-media/andromeda/otaku-maru-002-thumb.jpg","group":"Otaku Maru","label":"Otaku Maru 002"},{"kind":"image","src":"assets/fxstation-gallery-media/andromeda/otaku-maru-003.jpg","thumb":"assets/fxstation-gallery-media/andromeda/otaku-maru-003-thumb.jpg","group":"Otaku Maru","label":"Otaku Maru 003"},{"kind":"image","src":"assets/fxstation-gallery-media/andromeda/slip-fighter-001.jpg","thumb":"assets/fxstation-gallery-media/andromeda/slip-fighter-001-thumb.jpg","group":"Slip Fighter","label":"Slip Fighter 001"},{"kind":"image","src":"assets/fxstation-gallery-media/andromeda/slip-fighter-002.jpg","thumb":"assets/fxstation-gallery-media/andromeda/slip-fighter-002-thumb.jpg","group":"Slip Fighter","label":"Slip Fighter 002"},{"kind":"image","src":"assets/fxstation-gallery-media/andromeda/slip-fighter-003.jpg","thumb":"assets/fxstation-gallery-media/andromeda/slip-fighter-003-thumb.jpg","group":"Slip Fighter","label":"Slip Fighter 003"},{"kind":"video","src":"assets/fxstation-gallery-media/andromeda/007.mp4","thumb":"assets/fxstation-gallery-media/andromeda/007-thumb.jpg","group":"","label":"flyby4"},{"kind":"video","src":"assets/fxstation-gallery-media/andromeda/008.mp4","thumb":"assets/fxstation-gallery-media/andromeda/008-thumb.jpg","group":"","label":"flyby5"},{"kind":"video","src":"assets/fxstation-gallery-media/andromeda/009.mp4","thumb":"assets/fxstation-gallery-media/andromeda/009-thumb.jpg","group":"","label":"flyby6"},{"kind":"video","src":"assets/fxstation-gallery-media/andromeda/010.mp4","thumb":"assets/fxstation-gallery-media/andromeda/010-thumb.jpg","group":"","label":"flyby7"},{"kind":"video","src":"assets/fxstation-gallery-media/andromeda/011.mp4","thumb":"assets/fxstation-gallery-media/andromeda/011-thumb.jpg","group":"","label":"flyby9"},{"kind":"video","src":"assets/fxstation-gallery-media/andromeda/015.mp4","thumb":"assets/fxstation-gallery-media/andromeda/015-thumb.jpg","group":"","label":"maru"}],"groupNotes":{"Ambassador":"I designed the Ambassador as a small supporting ship for a single episode of Andromeda. It was a pretty straightforward build. I modeled it in LightWave, mixed in a few kitbashed parts and created custom textures for it.","Ascendant":"My first assignment on Andromeda was to give the show’s hero ship, the Andromeda Ascendant, a higher-resolution model. I was used to hard-surface modeling, and this was one of my first opportunities to build a spaceship with such organic curves.\n\nI kept the original shape largely intact, giving the ship a slightly sleeker profile. I think the extra detail in the model, along with the new textures and lighting, really brought out those curves.\n\nI also designed a second Ascendant-class ship from scratch for other episodes. It shared the hero ship’s distinctive lines, but it was a new design that hadn’t appeared on the show before. I used LightWave and Photoshop for both ships.","Magog":"The Magog ship was one of those odd-looking alien designs that I thought was really cool. Its unconventional, almost organic shape made it a lot of fun to build. I liked how it ended up looking both modern and strange.\n\nI did all the work in LightWave and Photoshop, and the ship appeared in a couple of episodes.","Otaku Maru":"The Otaku Maru was by far my favorite ship to work on in the series. Something about the combination of hard-surface modeling and the textures made it feel like a ship people might actually build and fly.\n\nTo me, the Otaku Maru was the real workhorse of the show. It seemed like whenever the action moved away from the Andromeda Ascendant, the Otaku Maru was right there in the thick of it. I always found those scenes more interesting, especially the way the cast interacted with the ship.\n\nI modeled, textured and lit the entire ship in NewTek’s LightWave 3D and painted the texture maps by hand in Photoshop.","Slip Fighter":"The Slip Fighter was another of the more organic designs I got to work on for Andromeda. I modeled, textured and lit it in LightWave 3D and painted the custom texture maps in Photoshop."}},{"id":"beyond","title":"Beyond","type":"Television","category":"Television","notes":"Beyond was a pilot that never aired. I modeled, textured and lit the spacecraft in LightWave 3D and created the custom texture maps in Photoshop.","match":["Beyond"],"entries":[{"kind":"image","src":"assets/fxstation-gallery-media/beyond/beyond-001.jpg","thumb":"assets/fxstation-gallery-media/beyond/beyond-001-thumb.jpg","group":"","label":"Beyond 001"},{"kind":"image","src":"assets/fxstation-gallery-media/beyond/beyond-002.jpg","thumb":"assets/fxstation-gallery-media/beyond/beyond-002-thumb.jpg","group":"","label":"Beyond 002"},{"kind":"image","src":"assets/fxstation-gallery-media/beyond/beyond-003.jpg","thumb":"assets/fxstation-gallery-media/beyond/beyond-003-thumb.jpg","group":"","label":"Beyond 003"},{"kind":"image","src":"assets/fxstation-gallery-media/beyond/beyond-004.jpg","thumb":"assets/fxstation-gallery-media/beyond/beyond-004-thumb.jpg","group":"","label":"Beyond 004"}]},{"id":"bionic-woman","title":"Bionic Woman","type":"Television","category":"Television","notes":"I modeled, textured and lit the helicopter for Bionic Woman in LightWave 3D and created the custom texture maps in Photoshop.","match":["Bionic Woman"],"entries":[{"kind":"image","src":"assets/fxstation-gallery-media/bionic-woman/bionic-woman-001.jpg","thumb":"assets/fxstation-gallery-media/bionic-woman/bionic-woman-001-thumb.jpg","group":"","label":"Bionic Woman 001"},{"kind":"image","src":"assets/fxstation-gallery-media/bionic-woman/bionic-woman-002.jpg","thumb":"assets/fxstation-gallery-media/bionic-woman/bionic-woman-002-thumb.jpg","group":"","label":"Bionic Woman 002"},{"kind":"image","src":"assets/fxstation-gallery-media/bionic-woman/bionic-woman-003.jpg","thumb":"assets/fxstation-gallery-media/bionic-woman/bionic-woman-003-thumb.jpg","group":"","label":"Bionic Woman 003"}]},{"id":"dan-dare","title":"Dan Dare","type":"Television","category":"Television","notes":"I modeled, textured and lit several ships, vehicles and digital sets for Dan Dare in LightWave 3D. I created the custom texture maps in Photoshop.","match":["Dan Dare"],"entries":[{"kind":"image","src":"assets/fxstation-gallery-media/dan-dare/dan-dare-001.jpg","thumb":"assets/fxstation-gallery-media/dan-dare/dan-dare-001-thumb.jpg","group":"","label":"Dan Dare 001"},{"kind":"image","src":"assets/fxstation-gallery-media/dan-dare/dan-dare-002.jpg","thumb":"assets/fxstation-gallery-media/dan-dare/dan-dare-002-thumb.jpg","group":"","label":"Dan Dare 002"},{"kind":"image","src":"assets/fxstation-gallery-media/dan-dare/dan-dare-003.jpg","thumb":"assets/fxstation-gallery-media/dan-dare/dan-dare-003-thumb.jpg","group":"","label":"Dan Dare 003"},{"kind":"image","src":"assets/fxstation-gallery-media/dan-dare/dan-dare-004.jpg","thumb":"assets/fxstation-gallery-media/dan-dare/dan-dare-004-thumb.jpg","group":"","label":"Dan Dare 004"},{"kind":"image","src":"assets/fxstation-gallery-media/dan-dare/dan-dare-005.jpg","thumb":"assets/fxstation-gallery-media/dan-dare/dan-dare-005-thumb.jpg","group":"","label":"Dan Dare 005"},{"kind":"image","src":"assets/fxstation-gallery-media/dan-dare/dan-dare-006.jpg","thumb":"assets/fxstation-gallery-media/dan-dare/dan-dare-006-thumb.jpg","group":"","label":"Dan Dare 006"},{"kind":"image","src":"assets/fxstation-gallery-media/dan-dare/dan-dare-007.jpg","thumb":"assets/fxstation-gallery-media/dan-dare/dan-dare-007-thumb.jpg","group":"","label":"Dan Dare 007"}]},{"id":"enterprise","title":"Star Trek: Enterprise","type":"Television","category":"Television","notes":"Most of my work on the first season of Star Trek: Enterprise was for the pilot, “Broken Bow.” I built the Suliban cell ships and the docking mechanism for the Enterprise NX-01.\n\nI later returned to the show through another studio. I created views of the devastation in Florida after the Xindi attack on Earth. I also modeled a version of Starfleet Headquarters for the series.\n\nI used LightWave and Photoshop for all of this work.","match":["Star Trek: Enterprise"],"entries":[{"kind":"image","src":"assets/fxstation-gallery-media/enterprise/enterprise-001.jpg","thumb":"assets/fxstation-gallery-media/enterprise/enterprise-001-thumb.jpg","group":"","label":"Star Trek: Enterprise 001"},{"kind":"image","src":"assets/fxstation-gallery-media/enterprise/enterprise-002.jpg","thumb":"assets/fxstation-gallery-media/enterprise/enterprise-002-thumb.jpg","group":"","label":"Star Trek: Enterprise 002"},{"kind":"image","src":"assets/fxstation-gallery-media/enterprise/enterprise-003.jpg","thumb":"assets/fxstation-gallery-media/enterprise/enterprise-003-thumb.jpg","group":"","label":"Star Trek: Enterprise 003"},{"kind":"image","src":"assets/fxstation-gallery-media/enterprise/enterprise-004.jpg","thumb":"assets/fxstation-gallery-media/enterprise/enterprise-004-thumb.jpg","group":"","label":"Star Trek: Enterprise 004"},{"kind":"image","src":"assets/fxstation-gallery-media/enterprise/enterprise-005.jpg","thumb":"assets/fxstation-gallery-media/enterprise/enterprise-005-thumb.jpg","group":"","label":"Star Trek: Enterprise 005"},{"kind":"image","src":"assets/fxstation-gallery-media/enterprise/enterprise-006.jpg","thumb":"assets/fxstation-gallery-media/enterprise/enterprise-006-thumb.jpg","group":"","label":"Star Trek: Enterprise 006"},{"kind":"image","src":"assets/fxstation-gallery-media/enterprise/enterprise-007.jpg","thumb":"assets/fxstation-gallery-media/enterprise/enterprise-007-thumb.jpg","group":"","label":"Star Trek: Enterprise 007"}]},{"id":"ering","title":"E-Ring","type":"Television","category":"Television","notes":"For E-Ring, I modeled, textured and lit submarines, a spy worm drone and several interior environments in LightWave 3D. I created the custom texture maps in Photoshop.","match":["E-Ring"],"entries":[{"kind":"image","src":"assets/fxstation-gallery-media/ering/ering-001.jpg","thumb":"assets/fxstation-gallery-media/ering/ering-001-thumb.jpg","group":"","label":"E-Ring 001"},{"kind":"image","src":"assets/fxstation-gallery-media/ering/ering-002.jpg","thumb":"assets/fxstation-gallery-media/ering/ering-002-thumb.jpg","group":"","label":"E-Ring 002"},{"kind":"image","src":"assets/fxstation-gallery-media/ering/ering-003.jpg","thumb":"assets/fxstation-gallery-media/ering/ering-003-thumb.jpg","group":"","label":"E-Ring 003"},{"kind":"image","src":"assets/fxstation-gallery-media/ering/ering-004.jpg","thumb":"assets/fxstation-gallery-media/ering/ering-004-thumb.jpg","group":"","label":"E-Ring 004"},{"kind":"image","src":"assets/fxstation-gallery-media/ering/ering-005.jpg","thumb":"assets/fxstation-gallery-media/ering/ering-005-thumb.jpg","group":"","label":"E-Ring 005"},{"kind":"image","src":"assets/fxstation-gallery-media/ering/ering-006.jpg","thumb":"assets/fxstation-gallery-media/ering/ering-006-thumb.jpg","group":"","label":"E-Ring 006"},{"kind":"image","src":"assets/fxstation-gallery-media/ering/ering-007.jpg","thumb":"assets/fxstation-gallery-media/ering/ering-007-thumb.jpg","group":"","label":"E-Ring 007"},{"kind":"image","src":"assets/fxstation-gallery-media/ering/ering-008.jpg","thumb":"assets/fxstation-gallery-media/ering/ering-008-thumb.jpg","group":"","label":"E-Ring 008"},{"kind":"image","src":"assets/fxstation-gallery-media/ering/ering-009.jpg","thumb":"assets/fxstation-gallery-media/ering/ering-009-thumb.jpg","group":"","label":"E-Ring 009"},{"kind":"image","src":"assets/fxstation-gallery-media/ering/ering-010.jpg","thumb":"assets/fxstation-gallery-media/ering/ering-010-thumb.jpg","group":"","label":"E-Ring 010"}]},{"id":"firefly","title":"Firefly","type":"Television","category":"Television","notes":"I modeled, textured and lit several of the ships, vehicles and environments for Firefly. Looking back, I think I had a hand in just about every part of the show in one way or another. It was an amazing experience.\n\nI built all the models you see here in LightWave 3D and created the custom texture maps in Photoshop.","match":["Firefly"],"entries":[{"kind":"image","src":"assets/fxstation-gallery-media/firefly/firefly-001.jpg","thumb":"assets/fxstation-gallery-media/firefly/firefly-001-thumb.jpg","group":"","label":"Firefly 001"},{"kind":"image","src":"assets/fxstation-gallery-media/firefly/firefly-002.jpg","thumb":"assets/fxstation-gallery-media/firefly/firefly-002-thumb.jpg","group":"","label":"Firefly 002"},{"kind":"image","src":"assets/fxstation-gallery-media/firefly/firefly-003.jpg","thumb":"assets/fxstation-gallery-media/firefly/firefly-003-thumb.jpg","group":"","label":"Firefly 003"},{"kind":"image","src":"assets/fxstation-gallery-media/firefly/firefly-004.jpg","thumb":"assets/fxstation-gallery-media/firefly/firefly-004-thumb.jpg","group":"","label":"Firefly 004"},{"kind":"image","src":"assets/fxstation-gallery-media/firefly/firefly-005.jpg","thumb":"assets/fxstation-gallery-media/firefly/firefly-005-thumb.jpg","group":"","label":"Firefly 005"},{"kind":"image","src":"assets/fxstation-gallery-media/firefly/firefly-006.jpg","thumb":"assets/fxstation-gallery-media/firefly/firefly-006-thumb.jpg","group":"","label":"Firefly 006"},{"kind":"image","src":"assets/fxstation-gallery-media/firefly/firefly-007.jpg","thumb":"assets/fxstation-gallery-media/firefly/firefly-007-thumb.jpg","group":"","label":"Firefly 007"},{"kind":"image","src":"assets/fxstation-gallery-media/firefly/firefly-008.jpg","thumb":"assets/fxstation-gallery-media/firefly/firefly-008-thumb.jpg","group":"","label":"Firefly 008"},{"kind":"image","src":"assets/fxstation-gallery-media/firefly/firefly-009.jpg","thumb":"assets/fxstation-gallery-media/firefly/firefly-009-thumb.jpg","group":"","label":"Firefly 009"},{"kind":"image","src":"assets/fxstation-gallery-media/firefly/firefly-010.jpg","thumb":"assets/fxstation-gallery-media/firefly/firefly-010-thumb.jpg","group":"","label":"Firefly 010"},{"kind":"image","src":"assets/fxstation-gallery-media/firefly/firefly-011.jpg","thumb":"assets/fxstation-gallery-media/firefly/firefly-011-thumb.jpg","group":"","label":"Firefly 011"},{"kind":"image","src":"assets/fxstation-gallery-media/firefly/firefly-012.jpg","thumb":"assets/fxstation-gallery-media/firefly/firefly-012-thumb.jpg","group":"","label":"Firefly 012"},{"kind":"image","src":"assets/fxstation-gallery-media/firefly/firefly-013.jpg","thumb":"assets/fxstation-gallery-media/firefly/firefly-013-thumb.jpg","group":"","label":"Firefly 013"},{"kind":"image","src":"assets/fxstation-gallery-media/firefly/firefly-014.jpg","thumb":"assets/fxstation-gallery-media/firefly/firefly-014-thumb.jpg","group":"","label":"Firefly 014"},{"kind":"image","src":"assets/fxstation-gallery-media/firefly/firefly-015.jpg","thumb":"assets/fxstation-gallery-media/firefly/firefly-015-thumb.jpg","group":"","label":"Firefly 015"},{"kind":"image","src":"assets/fxstation-gallery-media/firefly/firefly-016.jpg","thumb":"assets/fxstation-gallery-media/firefly/firefly-016-thumb.jpg","group":"","label":"Firefly 016"},{"kind":"image","src":"assets/fxstation-gallery-media/firefly/firefly-017.jpg","thumb":"assets/fxstation-gallery-media/firefly/firefly-017-thumb.jpg","group":"","label":"Firefly 017"},{"kind":"image","src":"assets/fxstation-gallery-media/firefly/firefly-018.jpg","thumb":"assets/fxstation-gallery-media/firefly/firefly-018-thumb.jpg","group":"","label":"Firefly 018"},{"kind":"image","src":"assets/fxstation-gallery-media/firefly/firefly-019.jpg","thumb":"assets/fxstation-gallery-media/firefly/firefly-019-thumb.jpg","group":"","label":"Firefly 019"},{"kind":"image","src":"assets/fxstation-gallery-media/firefly/firefly-020.jpg","thumb":"assets/fxstation-gallery-media/firefly/firefly-020-thumb.jpg","group":"","label":"Firefly 020"},{"kind":"image","src":"assets/fxstation-gallery-media/firefly/firefly-021.jpg","thumb":"assets/fxstation-gallery-media/firefly/firefly-021-thumb.jpg","group":"","label":"Firefly 021"},{"kind":"image","src":"assets/fxstation-gallery-media/firefly/firefly-022.jpg","thumb":"assets/fxstation-gallery-media/firefly/firefly-022-thumb.jpg","group":"","label":"Firefly 022"},{"kind":"image","src":"assets/fxstation-gallery-media/firefly/firefly-023.jpg","thumb":"assets/fxstation-gallery-media/firefly/firefly-023-thumb.jpg","group":"","label":"Firefly 023"},{"kind":"image","src":"assets/fxstation-gallery-media/firefly/firefly-024.jpg","thumb":"assets/fxstation-gallery-media/firefly/firefly-024-thumb.jpg","group":"","label":"Firefly 024"},{"kind":"image","src":"assets/fxstation-gallery-media/firefly/firefly-025.jpg","thumb":"assets/fxstation-gallery-media/firefly/firefly-025-thumb.jpg","group":"","label":"Firefly 025"},{"kind":"image","src":"assets/fxstation-gallery-media/firefly/firefly-026.jpg","thumb":"assets/fxstation-gallery-media/firefly/firefly-026-thumb.jpg","group":"","label":"Firefly 026"},{"kind":"image","src":"assets/fxstation-gallery-media/firefly/firefly-027.jpg","thumb":"assets/fxstation-gallery-media/firefly/firefly-027-thumb.jpg","group":"","label":"Firefly 027"},{"kind":"image","src":"assets/fxstation-gallery-media/firefly/firefly-028.jpg","thumb":"assets/fxstation-gallery-media/firefly/firefly-028-thumb.jpg","group":"","label":"Firefly 028"}]},{"id":"fringe","title":"Fringe","type":"Television","category":"Television","notes":"For Fringe, I modeled, textured and lit the Gaudí building for the show’s alternate version of New York City. I used LightWave 3D for that work and created the custom texture maps in Photoshop.","match":["Fringe"],"entries":[{"kind":"image","src":"assets/fxstation-gallery-media/fringe/fringe-001.jpg","thumb":"assets/fxstation-gallery-media/fringe/fringe-001-thumb.jpg","group":"","label":"Fringe 001"},{"kind":"image","src":"assets/fxstation-gallery-media/fringe/fringe-002.jpg","thumb":"assets/fxstation-gallery-media/fringe/fringe-002-thumb.jpg","group":"","label":"Fringe 002"},{"kind":"image","src":"assets/fxstation-gallery-media/fringe/fringe-003.jpg","thumb":"assets/fxstation-gallery-media/fringe/fringe-003-thumb.jpg","group":"","label":"Fringe 003"},{"kind":"image","src":"assets/fxstation-gallery-media/fringe/fringe-004.jpg","thumb":"assets/fxstation-gallery-media/fringe/fringe-004-thumb.jpg","group":"","label":"Fringe 004"},{"kind":"image","src":"assets/fxstation-gallery-media/fringe/fringe-005.jpg","thumb":"assets/fxstation-gallery-media/fringe/fringe-005-thumb.jpg","group":"","label":"Fringe 005"}]},{"id":"global-frequency","title":"Global Frequency","type":"Television","category":"Television","notes":"For Global Frequency, I modeled, textured and lit the satellite and a building façade in LightWave 3D. I built the façade for a camera push-in and created the custom texture maps for both models in Photoshop.","match":["Global Frequency"],"entries":[{"kind":"image","src":"assets/fxstation-gallery-media/global-frequency/global-frequency-001.jpg","thumb":"assets/fxstation-gallery-media/global-frequency/global-frequency-001-thumb.jpg","group":"","label":"Global Frequency 001"},{"kind":"image","src":"assets/fxstation-gallery-media/global-frequency/global-frequency-002.jpg","thumb":"assets/fxstation-gallery-media/global-frequency/global-frequency-002-thumb.jpg","group":"","label":"Global Frequency 002"},{"kind":"image","src":"assets/fxstation-gallery-media/global-frequency/global-frequency-003.jpg","thumb":"assets/fxstation-gallery-media/global-frequency/global-frequency-003-thumb.jpg","group":"","label":"Global Frequency 003"},{"kind":"image","src":"assets/fxstation-gallery-media/global-frequency/global-frequency-004.jpg","thumb":"assets/fxstation-gallery-media/global-frequency/global-frequency-004-thumb.jpg","group":"","label":"Global Frequency 004"},{"kind":"image","src":"assets/fxstation-gallery-media/global-frequency/global-frequency-005.jpg","thumb":"assets/fxstation-gallery-media/global-frequency/global-frequency-005-thumb.jpg","group":"","label":"Global Frequency 005"}]},{"id":"jericho","title":"Jericho","type":"Television","category":"Television","notes":"For the series finale of Jericho, I modeled, textured and lit the F-22 Raptor in LightWave 3D. I created the custom texture maps in Photoshop.","match":["Jericho: Series Finale"],"entries":[{"kind":"image","src":"assets/fxstation-gallery-media/jericho/jericho-001.jpg","thumb":"assets/fxstation-gallery-media/jericho/jericho-001-thumb.jpg","group":"","label":"Jericho 001"},{"kind":"image","src":"assets/fxstation-gallery-media/jericho/jericho-002.jpg","thumb":"assets/fxstation-gallery-media/jericho/jericho-002-thumb.jpg","group":"","label":"Jericho 002"},{"kind":"image","src":"assets/fxstation-gallery-media/jericho/jericho-003.jpg","thumb":"assets/fxstation-gallery-media/jericho/jericho-003-thumb.jpg","group":"","label":"Jericho 003"},{"kind":"image","src":"assets/fxstation-gallery-media/jericho/jericho-004.jpg","thumb":"assets/fxstation-gallery-media/jericho/jericho-004-thumb.jpg","group":"","label":"Jericho 004"}]},{"id":"lost-in-space","title":"The Robinsons: Lost in Space","type":"Television","category":"Television","notes":"Working from concept artwork supplied for the pilot of The Robinsons: Lost in Space, I modeled, textured and lit the Jupiter 2 in LightWave 3D. I created the custom texture maps in Photoshop.","match":["The Robinsons: Lost in Space"],"entries":[{"kind":"image","src":"assets/fxstation-gallery-media/lost-in-space/lost-in-space-001.jpg","thumb":"assets/fxstation-gallery-media/lost-in-space/lost-in-space-001-thumb.jpg","group":"","label":"The Robinsons: Lost in Space 001"},{"kind":"image","src":"assets/fxstation-gallery-media/lost-in-space/lost-in-space-002.jpg","thumb":"assets/fxstation-gallery-media/lost-in-space/lost-in-space-002-thumb.jpg","group":"","label":"The Robinsons: Lost in Space 002"},{"kind":"image","src":"assets/fxstation-gallery-media/lost-in-space/lost-in-space-003.jpg","thumb":"assets/fxstation-gallery-media/lost-in-space/lost-in-space-003-thumb.jpg","group":"","label":"The Robinsons: Lost in Space 003"},{"kind":"image","src":"assets/fxstation-gallery-media/lost-in-space/lost-in-space-004.jpg","thumb":"assets/fxstation-gallery-media/lost-in-space/lost-in-space-004-thumb.jpg","group":"","label":"The Robinsons: Lost in Space 004"},{"kind":"image","src":"assets/fxstation-gallery-media/lost-in-space/lost-in-space-005.jpg","thumb":"assets/fxstation-gallery-media/lost-in-space/lost-in-space-005-thumb.jpg","group":"","label":"The Robinsons: Lost in Space 005"},{"kind":"image","src":"assets/fxstation-gallery-media/lost-in-space/lost-in-space-006.jpg","thumb":"assets/fxstation-gallery-media/lost-in-space/lost-in-space-006-thumb.jpg","group":"","label":"The Robinsons: Lost in Space 006"},{"kind":"image","src":"assets/fxstation-gallery-media/lost-in-space/lost-in-space-007.jpg","thumb":"assets/fxstation-gallery-media/lost-in-space/lost-in-space-007-thumb.jpg","group":"","label":"The Robinsons: Lost in Space 007"}]},{"id":"stargate-universe","title":"Stargate Universe","type":"Television","category":"Television","notes":"The silhouette of Destiny, the main ship in Stargate Universe, came from a chevron one of the show’s producers drew on a napkin. I know that sounds funny, but sometimes that’s how it works.\n\nI had concept art for certain sections of the ship and some creative freedom to develop the rest. I think we went through about 30 designs before we settled on the one you see here.\n\nI then built a high-resolution model with enough detail to hold up during tight camera push-ins. I modeled, textured and lit Destiny in LightWave 3D and created the custom texture maps in Photoshop. It was a particularly satisfying project to work on.","match":["Stargate Universe"],"entries":[{"kind":"image","src":"assets/fxstation-gallery-media/stargate-universe/stargate-universe-001.jpg","thumb":"assets/fxstation-gallery-media/stargate-universe/stargate-universe-001-thumb.jpg","group":"","label":"Stargate Universe 001"},{"kind":"image","src":"assets/fxstation-gallery-media/stargate-universe/stargate-universe-002.jpg","thumb":"assets/fxstation-gallery-media/stargate-universe/stargate-universe-002-thumb.jpg","group":"","label":"Stargate Universe 002"},{"kind":"image","src":"assets/fxstation-gallery-media/stargate-universe/stargate-universe-003.jpg","thumb":"assets/fxstation-gallery-media/stargate-universe/stargate-universe-003-thumb.jpg","group":"","label":"Stargate Universe 003"},{"kind":"image","src":"assets/fxstation-gallery-media/stargate-universe/stargate-universe-004.jpg","thumb":"assets/fxstation-gallery-media/stargate-universe/stargate-universe-004-thumb.jpg","group":"","label":"Stargate Universe 004"},{"kind":"image","src":"assets/fxstation-gallery-media/stargate-universe/stargate-universe-005.jpg","thumb":"assets/fxstation-gallery-media/stargate-universe/stargate-universe-005-thumb.jpg","group":"","label":"Stargate Universe 005"},{"kind":"image","src":"assets/fxstation-gallery-media/stargate-universe/stargate-universe-006.jpg","thumb":"assets/fxstation-gallery-media/stargate-universe/stargate-universe-006-thumb.jpg","group":"","label":"Stargate Universe 006"},{"kind":"video","src":"assets/fxstation-gallery-media/stargate-universe/006.mp4","thumb":"assets/fxstation-gallery-media/stargate-universe/006-thumb.jpg","group":"","label":"Stargate_Universe__Air_and_Fire_video"}]},{"id":"starship-troopers-animated-series","title":"Roughnecks: Starship Troopers Chronicles","type":"Television","category":"Television","notes":"My very first job in visual effects was working on Roughnecks: Starship Troopers Chronicles at Foundation Imaging.\n\nI modeled, textured and lit several of the show’s ships, props and interior environments in LightWave 3D. I created the custom texture maps in Photoshop.","match":["Roughnecks: Starship Troopers Chronicles"],"entries":[{"kind":"image","src":"assets/fxstation-gallery-media/starship-troopers-animated-series/starship-troopers-animated-series-001.jpg","thumb":"assets/fxstation-gallery-media/starship-troopers-animated-series/starship-troopers-animated-series-001-thumb.jpg","group":"","label":"Roughnecks: Starship Troopers Chronicles 001"},{"kind":"image","src":"assets/fxstation-gallery-media/starship-troopers-animated-series/starship-troopers-animated-series-002.jpg","thumb":"assets/fxstation-gallery-media/starship-troopers-animated-series/starship-troopers-animated-series-002-thumb.jpg","group":"","label":"Roughnecks: Starship Troopers Chronicles 002"},{"kind":"image","src":"assets/fxstation-gallery-media/starship-troopers-animated-series/starship-troopers-animated-series-003.jpg","thumb":"assets/fxstation-gallery-media/starship-troopers-animated-series/starship-troopers-animated-series-003-thumb.jpg","group":"","label":"Roughnecks: Starship Troopers Chronicles 003"},{"kind":"image","src":"assets/fxstation-gallery-media/starship-troopers-animated-series/starship-troopers-animated-series-004.jpg","thumb":"assets/fxstation-gallery-media/starship-troopers-animated-series/starship-troopers-animated-series-004-thumb.jpg","group":"","label":"Roughnecks: Starship Troopers Chronicles 004"},{"kind":"image","src":"assets/fxstation-gallery-media/starship-troopers-animated-series/starship-troopers-animated-series-005.jpg","thumb":"assets/fxstation-gallery-media/starship-troopers-animated-series/starship-troopers-animated-series-005-thumb.jpg","group":"","label":"Roughnecks: Starship Troopers Chronicles 005"},{"kind":"image","src":"assets/fxstation-gallery-media/starship-troopers-animated-series/starship-troopers-animated-series-006.jpg","thumb":"assets/fxstation-gallery-media/starship-troopers-animated-series/starship-troopers-animated-series-006-thumb.jpg","group":"","label":"Roughnecks: Starship Troopers Chronicles 006"},{"kind":"image","src":"assets/fxstation-gallery-media/starship-troopers-animated-series/starship-troopers-animated-series-007.jpg","thumb":"assets/fxstation-gallery-media/starship-troopers-animated-series/starship-troopers-animated-series-007-thumb.jpg","group":"","label":"Roughnecks: Starship Troopers Chronicles 007"},{"kind":"image","src":"assets/fxstation-gallery-media/starship-troopers-animated-series/starship-troopers-animated-series-008.jpg","thumb":"assets/fxstation-gallery-media/starship-troopers-animated-series/starship-troopers-animated-series-008-thumb.jpg","group":"","label":"Roughnecks: Starship Troopers Chronicles 008"},{"kind":"image","src":"assets/fxstation-gallery-media/starship-troopers-animated-series/starship-troopers-animated-series-009.jpg","thumb":"assets/fxstation-gallery-media/starship-troopers-animated-series/starship-troopers-animated-series-009-thumb.jpg","group":"","label":"Roughnecks: Starship Troopers Chronicles 009"}]},{"id":"voyager","title":"Star Trek: Voyager","type":"Television","category":"Television","notes":"I was still at Foundation Imaging when I worked on the series finale of Star Trek: Voyager. The highlight for me was modeling the armor plating that deployed over Voyager’s hull in combat against enemies like the Borg. I also modeled the armor emitters mounted on the ship’s hull.\n\nI textured and lit the admiral’s shuttle in LightWave 3D and created the custom texture maps in Photoshop.","match":["Star Trek: Voyager"],"entries":[{"kind":"image","src":"assets/fxstation-gallery-media/voyager/voyager-001.jpg","thumb":"assets/fxstation-gallery-media/voyager/voyager-001-thumb.jpg","group":"","label":"Star Trek: Voyager 001"},{"kind":"image","src":"assets/fxstation-gallery-media/voyager/voyager-002.jpg","thumb":"assets/fxstation-gallery-media/voyager/voyager-002-thumb.jpg","group":"","label":"Star Trek: Voyager 002"},{"kind":"image","src":"assets/fxstation-gallery-media/voyager/voyager-003.jpg","thumb":"assets/fxstation-gallery-media/voyager/voyager-003-thumb.jpg","group":"","label":"Star Trek: Voyager 003"},{"kind":"image","src":"assets/fxstation-gallery-media/voyager/voyager-004.jpg","thumb":"assets/fxstation-gallery-media/voyager/voyager-004-thumb.jpg","group":"","label":"Star Trek: Voyager 004"},{"kind":"image","src":"assets/fxstation-gallery-media/voyager/voyager-005.jpg","thumb":"assets/fxstation-gallery-media/voyager/voyager-005-thumb.jpg","group":"","label":"Star Trek: Voyager 005"},{"kind":"image","src":"assets/fxstation-gallery-media/voyager/voyager-006.jpg","thumb":"assets/fxstation-gallery-media/voyager/voyager-006-thumb.jpg","group":"","label":"Star Trek: Voyager 006"},{"kind":"image","src":"assets/fxstation-gallery-media/voyager/voyager-007.jpg","thumb":"assets/fxstation-gallery-media/voyager/voyager-007-thumb.jpg","group":"","label":"Star Trek: Voyager 007"}]},{"id":"justice","title":"Justice","type":"Television","category":"Television","notes":"For Justice, I animated a sequence recreating a plane crash. I also modeled, textured and lit the airplane in LightWave 3D and created the custom texture maps in Photoshop.","match":["Justice"],"entries":[{"kind":"video","src":"assets/fxstation-gallery-media/justice/001.mp4","thumb":"assets/fxstation-gallery-media/justice/001-thumb.jpg","group":"","label":"plane_sequence_r010"}]},{"id":"black-eyed-peas","title":"Let’s Get It Started — Black Eyed Peas","category":"Music videos","type":"Music videos","match":["Let’s Get It Started — Black Eyed Peas"],"entries":[{"kind":"image","src":"assets/fxstation-gallery-media/black-eyed-peas/black-eyed-peas-001.jpg","thumb":"assets/fxstation-gallery-media/black-eyed-peas/black-eyed-peas-001-thumb.jpg","group":"","label":"Let’s Get It Started — Black Eyed Peas 001"},{"kind":"image","src":"assets/fxstation-gallery-media/black-eyed-peas/black-eyed-peas-002.jpg","thumb":"assets/fxstation-gallery-media/black-eyed-peas/black-eyed-peas-002-thumb.jpg","group":"","label":"Let’s Get It Started — Black Eyed Peas 002"},{"kind":"image","src":"assets/fxstation-gallery-media/black-eyed-peas/black-eyed-peas-003.jpg","thumb":"assets/fxstation-gallery-media/black-eyed-peas/black-eyed-peas-003-thumb.jpg","group":"","label":"Let’s Get It Started — Black Eyed Peas 003"}],"notes":"For the Black Eyed Peas’ “Let’s Get It Started” video, I used LightWave 3D to model, texture and light the city buildings and street-level props you see here. I created the custom texture maps in Photoshop."},{"id":"buffy-the-vampire-slayer","title":"Buffy the Vampire Slayer","category":"Television","type":"Television","match":["Buffy the Vampire Slayer"],"entries":[{"kind":"image","src":"assets/fxstation-gallery-media/buffy-the-vampire-slayer/buffy-the-vampire-slayer-001.jpg","thumb":"assets/fxstation-gallery-media/buffy-the-vampire-slayer/buffy-the-vampire-slayer-001-thumb.jpg","group":"","label":"Buffy the Vampire Slayer 001"},{"kind":"image","src":"assets/fxstation-gallery-media/buffy-the-vampire-slayer/buffy-the-vampire-slayer-002.jpg","thumb":"assets/fxstation-gallery-media/buffy-the-vampire-slayer/buffy-the-vampire-slayer-002-thumb.jpg","group":"","label":"Buffy the Vampire Slayer 002"},{"kind":"image","src":"assets/fxstation-gallery-media/buffy-the-vampire-slayer/buffy-the-vampire-slayer-003.jpg","thumb":"assets/fxstation-gallery-media/buffy-the-vampire-slayer/buffy-the-vampire-slayer-003-thumb.jpg","group":"","label":"Buffy the Vampire Slayer 003"},{"kind":"image","src":"assets/fxstation-gallery-media/buffy-the-vampire-slayer/buffy-the-vampire-slayer-004.jpg","thumb":"assets/fxstation-gallery-media/buffy-the-vampire-slayer/buffy-the-vampire-slayer-004-thumb.jpg","group":"","label":"Buffy the Vampire Slayer 004"},{"kind":"image","src":"assets/fxstation-gallery-media/buffy-the-vampire-slayer/buffy-the-vampire-slayer-005.jpg","thumb":"assets/fxstation-gallery-media/buffy-the-vampire-slayer/buffy-the-vampire-slayer-005-thumb.jpg","group":"","label":"Buffy the Vampire Slayer 005"},{"kind":"image","src":"assets/fxstation-gallery-media/buffy-the-vampire-slayer/buffy-the-vampire-slayer-006.jpg","thumb":"assets/fxstation-gallery-media/buffy-the-vampire-slayer/buffy-the-vampire-slayer-006-thumb.jpg","group":"","label":"Buffy the Vampire Slayer 006"}],"notes":"For the series finale of Buffy the Vampire Slayer, I created the crater left behind after the destruction of Sunnydale. Beneath the town lay a vast cavern inhabited by vampires.\n\nI used LightWave 3D for the modeling, texturing and lighting, and Photoshop to create the custom texture maps."},{"id":"hero-spider-man","title":"Hero — Chad Kroeger, Spider-Man movie theme","category":"Music videos","type":"Music videos","match":["Hero — Chad Kroeger, Spider-Man movie theme"],"entries":[{"kind":"image","src":"assets/fxstation-gallery-media/hero-spider-man/hero-spider-man-001.jpg","thumb":"assets/fxstation-gallery-media/hero-spider-man/hero-spider-man-001-thumb.jpg","group":"","label":"Hero — Chad Kroeger, Spider-Man movie theme 001"},{"kind":"image","src":"assets/fxstation-gallery-media/hero-spider-man/hero-spider-man-002.jpg","thumb":"assets/fxstation-gallery-media/hero-spider-man/hero-spider-man-002-thumb.jpg","group":"","label":"Hero — Chad Kroeger, Spider-Man movie theme 002"},{"kind":"image","src":"assets/fxstation-gallery-media/hero-spider-man/hero-spider-man-003.jpg","thumb":"assets/fxstation-gallery-media/hero-spider-man/hero-spider-man-003-thumb.jpg","group":"","label":"Hero — Chad Kroeger, Spider-Man movie theme 003"},{"kind":"image","src":"assets/fxstation-gallery-media/hero-spider-man/hero-spider-man-004.jpg","thumb":"assets/fxstation-gallery-media/hero-spider-man/hero-spider-man-004-thumb.jpg","group":"","label":"Hero — Chad Kroeger, Spider-Man movie theme 004"}],"notes":"For Chad Kroeger’s “Hero” music video, I used LightWave 3D to model, texture and light the city environments surrounding the elevated train. I created the custom texture maps in Photoshop."},{"id":"honda-vtx","title":"Honda VTX","category":"Commercials","type":"Commercials","match":["Honda Motorcycles"],"entries":[{"kind":"image","src":"assets/fxstation-gallery-media/honda-vtx/honda-vtx-001.jpg","thumb":"assets/fxstation-gallery-media/honda-vtx/honda-vtx-001-thumb.jpg","group":"","label":"Honda VTX 001"},{"kind":"image","src":"assets/fxstation-gallery-media/honda-vtx/honda-vtx-002.jpg","thumb":"assets/fxstation-gallery-media/honda-vtx/honda-vtx-002-thumb.jpg","group":"","label":"Honda VTX 002"},{"kind":"image","src":"assets/fxstation-gallery-media/honda-vtx/honda-vtx-003.jpg","thumb":"assets/fxstation-gallery-media/honda-vtx/honda-vtx-003-thumb.jpg","group":"","label":"Honda VTX 003"}],"notes":"For the Honda VTX commercial, I modeled, textured and lit the motorcycles in LightWave 3D. I created the custom texture maps in Photoshop."},{"id":"medical-investigations","title":"Medical Investigations","category":"Television","type":"Television","match":["Medical Investigations"],"entries":[{"kind":"image","src":"assets/fxstation-gallery-media/medical-investigations/medical-investigations-001.jpg","thumb":"assets/fxstation-gallery-media/medical-investigations/medical-investigations-001-thumb.jpg","group":"","label":"Medical Investigations 001"},{"kind":"image","src":"assets/fxstation-gallery-media/medical-investigations/medical-investigations-002.jpg","thumb":"assets/fxstation-gallery-media/medical-investigations/medical-investigations-002-thumb.jpg","group":"","label":"Medical Investigations 002"},{"kind":"image","src":"assets/fxstation-gallery-media/medical-investigations/medical-investigations-003.jpg","thumb":"assets/fxstation-gallery-media/medical-investigations/medical-investigations-003-thumb.jpg","group":"","label":"Medical Investigations 003"},{"kind":"image","src":"assets/fxstation-gallery-media/medical-investigations/medical-investigations-004.jpg","thumb":"assets/fxstation-gallery-media/medical-investigations/medical-investigations-004-thumb.jpg","group":"","label":"Medical Investigations 004"}],"notes":"I modeled, textured and lit the main helicopter for Medical Investigations in LightWave 3D. I created the custom texture maps in Photoshop."}];
+const credits = {
+ 'Television': 'Fringe|FlashForward|Stargate Universe|Stargate: Continuum|Terminator: The Sarah Connor Chronicles|Jericho: Series Finale|Babylon 5: The Lost Tales|Stargate Atlantis, Seasons 2–5|Stargate: The Ark of Truth|Stargate SG-1 (late seasons)|Battlestar Galactica: Razor|Battlestar Galactica Miniseries|Battlestar Galactica, Seasons 1–4|The Dresden Files|Drive|Justice|Standoff|Eureka|CSI|CSI: Miami|E-Ring|Beyond|Global Frequency|The Robinsons: Lost in Space (Pilot)|NYPD 2069 (Pilot)|Firefly|Andromeda, Season 4|Odyssey 5|Medical Investigations|Miracles|Buffy the Vampire Slayer|Star Trek: Voyager, Series Finale|Star Trek: Enterprise, “Broken Bow” Premiere|Star Trek: Enterprise, Xindi attack aftermath|Roughnecks: Starship Troopers Chronicles|Dan Dare|Max Steel',
+ 'Film & attractions':'Serenity|Star Trek: The Experience (Las Vegas)|Star Trek: The Motion Picture — Director’s Cut',
+ 'Games':'Tiberium|Twisted Metal: Black Cinematics|Batman E3 Trailer|Heist',
+ 'Music videos':'Fly Away from Here — Aerosmith|Hero — Chad Kroeger, Spider-Man movie theme|Points of Authority — Linkin Park|Let’s Get It Started — Black Eyed Peas',
+ 'Commercials':'Sprint|Honda Motorcycles|Honda Jet|Brother (copiers)|Nokia|Tecate Beer|Florida Marlins',
+ 'Print & web':'GameStop|Mini Cooper Robot Ad Campaign|Star Trek: Ships of the Line (2004–2009)|Star Trek Fact Files|Star Trek Communicator|Star Trek Magazine|3D World|Post Magazine|Fearnet',
+ 'Other projects & prototypes':'The Last Starfighter|Mech Warrior|Heavy Gear|Iron Man Mark III Suit'
+};
+const ambience = document.querySelector('#ambience');
+const ambienceToggle = document.querySelector('#ambience-toggle');
+const ambienceStatus = document.querySelector('#ambience-status');
+ambience.volume = 1;
+ambience.addEventListener('playing', () => {
+ ambienceToggle.textContent = 'Pause ambience';
+});
+ambience.addEventListener('pause', () => {
+ ambienceToggle.textContent = 'Play ambience';
+});
+ambienceToggle.addEventListener('click', async () => {
+ ambienceStatus.textContent = '';
+ if (!ambience.paused) {
+  ambience.pause();
+  return;
+ }
+ try {
+  await ambience.play();
+ } catch {
+  ambienceStatus.textContent = 'Audio playback is unavailable in this browser.';
+ }
+});
+
+const projectGrid = document.querySelector('#projects');
+const gallery = document.querySelector('#gallery');
+const galleryMedia = document.querySelector('#gallery-media');
+const galleryGroups = document.querySelector('#gallery-groups');
+const filmstrip = document.querySelector('#filmstrip');
+const previous = document.querySelector('#previous');
+const next = document.querySelector('#next');
+let activeProject;
+let activeEntries = [];
+let index = 0;
+
+function entrySource(entry, size = '1500w') {
+ return size === '1500w' && entry.kind === 'image' ? entry.src : entry.thumb;
+}
+
+function projectCover(project) {
+ return project.entries.find(entry => entry.kind === 'image') || project.entries[0];
+}
+
+function showFrame() {
+ const entry = activeEntries[index];
+ const media = document.createElement(entry.kind === 'video' ? 'video' : 'img');
+ if (entry.kind === 'video') {
+  media.controls = true;
+  media.playsInline = true;
+  media.preload = 'metadata';
+  media.poster = entry.thumb;
+  media.src = entry.src;
+  media.setAttribute('aria-label', activeProject.title + ' video' + (entry.label ? ' — ' + entry.label : ''));
+ } else {
+  media.src = entrySource(entry);
+  media.alt = activeProject.title + ' — ' + (entry.label || 'original gallery frame ' + (index + 1));
+  media.draggable = false;
+ }
+ galleryMedia.querySelector('video')?.pause();
+ galleryMedia.replaceChildren(media);
+ for (const [position, thumbnail] of Array.from(filmstrip.children).entries()) {
+  thumbnail.setAttribute('aria-pressed', String(position === index));
+ }
+ filmstrip.children[index]?.scrollIntoView({block:'nearest', inline:'nearest'});
+ document.querySelector('#frame-number').textContent = (index + 1) + ' / ' + activeEntries.length + (entry.kind === 'video' ? ' · Video' : '');
+ previous.disabled = index === 0;
+ next.disabled = index === activeEntries.length - 1;
+}
+
+function selectGalleryMedia(group) {
+ const notes = document.querySelector('#project-notes');
+ const folder = group.startsWith('folder:') ? group.slice(7) : '';
+ notes.textContent = activeProject.groupNotes?.[folder] ?? activeProject.notes;
+ notes.style.whiteSpace = 'pre-line';
+ notes.hidden = !notes.textContent;
+ activeEntries = activeProject.entries.filter(entry =>
+  group === 'all' || (group === 'videos' ? entry.kind === 'video' : entry.group === group.slice(7))
+ );
+ for (const button of galleryGroups.children) {
+  button.setAttribute('aria-pressed', String(button.dataset.group === group));
+ }
+ index = 0;
+ filmstrip.replaceChildren();
+ filmstrip.scrollLeft = 0;
+ for (const [position, entry] of activeEntries.entries()) {
+  const thumbnail = document.createElement('button');
+  thumbnail.type = 'button';
+  thumbnail.setAttribute('aria-label', 'Show ' + (entry.kind === 'video' ? 'video ' : 'frame ') + (position + 1));
+  const preview = document.createElement('img');
+  preview.src = entrySource(entry, '300w');
+  preview.alt = '';
+  preview.loading = 'lazy';
+  preview.draggable = false;
+  thumbnail.append(preview);
+  if (entry.kind === 'video') {
+   const marker = document.createElement('span');
+   marker.className = 'video-marker';
+   marker.setAttribute('aria-hidden', 'true');
+   marker.textContent = '▶';
+   thumbnail.append(marker);
+  }
+  thumbnail.addEventListener('click', () => {
+   if (index === position) return;
+   index = position;
+   showFrame();
+  });
+  filmstrip.append(thumbnail);
+ }
+ showFrame();
+}
+
+function openProject(id) {
+ activeProject = projects.find(project => project.id === id);
+ const groups = new Set(activeProject.entries.map(entry => entry.group));
+ const options = [['all','All media']];
+ if (activeProject.entries.some(entry => entry.kind === 'video')) options.push(['videos','Videos only']);
+ if (groups.size > 1 || !groups.has('')) {
+  for (const folder of groups) options.push(['folder:' + folder, folder || 'Main gallery']);
+ }
+ galleryGroups.replaceChildren();
+ galleryGroups.hidden = options.length === 1;
+ for (const [group, label] of options) {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.dataset.group = group;
+  button.textContent = label;
+  button.addEventListener('click', () => {
+   if (button.getAttribute('aria-pressed') !== 'true') selectGalleryMedia(group);
+  });
+  galleryGroups.append(button);
+ }
+ document.querySelector('#project-title').textContent = activeProject.title;
+ document.querySelector('#project-type').textContent = activeProject.type;
+ selectGalleryMedia('all');
+ gallery.showModal();
+ updateOrbitPlayback();
+}
+gallery.addEventListener('close', () => galleryMedia.querySelector('video')?.pause());
+
+const galleryImages = '#gallery img, .hero-gallery-thumb, .card img, .work-showcase-image img';
+document.addEventListener('contextmenu', event => {
+ if (event.target.matches(galleryImages)) event.preventDefault();
+});
+document.addEventListener('dragstart', event => {
+ if (event.target.matches(galleryImages)) event.preventDefault();
+});
+
+for (const project of projects) {
+ const card = document.createElement('button');
+ card.className = 'card';
+ card.dataset.category = project.category;
+ card.innerHTML = '<img alt="" loading="lazy"><span class="info"><span class="meta"></span><span class="name"></span></span>';
+ card.querySelector('img').src = entrySource(projectCover(project), '750w');
+ card.querySelector('.meta').textContent = project.type + (project.entries.some(entry => entry.kind === 'video') ? ' · Video' : '');
+ card.querySelector('.name').textContent = project.title;
+ card.addEventListener('click', () => openProject(project.id));
+ projectGrid.append(card);
+}
+document.querySelectorAll('[data-project]').forEach(link => link.addEventListener('click', event => {
+ event.preventDefault();
+ openProject(link.dataset.project);
+}));
+
+const showcase = document.querySelector('#work-showcase');
+const showcaseProject = document.querySelector('#work-showcase-project');
+const showcaseImage = document.querySelector('#work-showcase-image');
+const showcaseType = document.querySelector('#work-showcase-type');
+const showcaseTitle = document.querySelector('#work-showcase-title');
+const showcasePlay = document.querySelector('#work-showcase-play');
+const showcaseControls = showcasePlay.parentElement;
+const featuredProjects = ['battlestar', 'serenity', 'shipsoftheline', 'stargate',
+ 'command-and-conquer', 'firefly'].map(id => projects.find(project => project.id === id));
+const reducedShowcaseMotion = matchMedia('(prefers-reduced-motion: reduce)');
+let showcaseProjects = featuredProjects;
+let showcaseIndex = 0;
+let showcasePlaying = !reducedShowcaseMotion.matches;
+
+function renderShowcase() {
+ const project = showcaseProjects[showcaseIndex];
+ showcase.hidden = !project;
+ showcaseControls.hidden = showcaseProjects.length < 2;
+ if (!project) return;
+
+ const frame = new Image();
+ frame.alt = '';
+ frame.src = entrySource(projectCover(project));
+ showcaseImage.replaceChildren(frame);
+ showcaseType.textContent = project.type;
+ showcaseTitle.textContent = project.title;
+}
+
+function stepShowcase(direction) {
+ showcaseIndex = (showcaseIndex + direction + showcaseProjects.length) % showcaseProjects.length;
+ renderShowcase();
+}
+
+function updateShowcasePlayButton() {
+ showcasePlay.textContent = showcasePlaying ? 'Pause' : 'Play';
+ showcasePlay.setAttribute('aria-label', showcasePlaying ? 'Pause slideshow' : 'Play slideshow');
+}
+
+showcaseProject.addEventListener('click', () => openProject(showcaseProjects[showcaseIndex].id));
+document.querySelector('#work-showcase-previous').addEventListener('click', () => stepShowcase(-1));
+document.querySelector('#work-showcase-next').addEventListener('click', () => stepShowcase(1));
+showcasePlay.addEventListener('click', () => {
+ showcasePlaying = !showcasePlaying;
+ updateShowcasePlayButton();
+});
+reducedShowcaseMotion.addEventListener('change', event => {
+ showcasePlaying = !event.matches;
+ updateShowcasePlayButton();
+});
+updateShowcasePlayButton();
+renderShowcase();
+
+let showcaseVisible = false;
+const showcaseObserver = new IntersectionObserver(([entry]) => { showcaseVisible = entry.isIntersecting; });
+showcaseObserver.observe(showcase);
+setInterval(() => {
+ if (showcasePlaying && showcaseVisible && !document.hidden && !gallery.open &&
+     showcaseProjects.length > 1 && !showcase.matches(':hover, :focus-within')) stepShowcase(1);
+}, 6500);
+const filterBar = document.querySelector('.filters');
+filterBar.replaceChildren();
+for (const [category, label] of [['All','All'], ...Object.keys(credits).map(category => [category, {
+ 'Film & attractions':'Film', 'Print & web':'Print', 'Other projects & prototypes':'Prototypes'
+}[category] || category])]) {
+ const button = document.createElement('button');
+ button.type = 'button';
+ button.textContent = label;
+ button.setAttribute('aria-pressed', String(category === 'All'));
+ button.addEventListener('click', () => {
+  for (const filter of filterBar.children) filter.setAttribute('aria-pressed', String(filter === button));
+  for (const card of projectGrid.children) card.hidden = category !== 'All' && card.dataset.category !== category;
+  showcaseProjects = category === 'All' ? featuredProjects :
+   projects.filter(project => project.category === category).slice(0, 6);
+  showcaseIndex = 0;
+  renderShowcase();
+ });
+ filterBar.append(button);
+}
+previous.addEventListener('click', () => { index--; showFrame(); });
+next.addEventListener('click', () => { index++; showFrame(); });
+gallery.addEventListener('keydown', event => {
+ const control = { ArrowLeft: previous, ArrowRight: next }[event.key];
+ if (!control || event.target.closest('select, video')) return;
+ event.preventDefault();
+ if (control.disabled) return;
+ const thumbnailFocused = filmstrip.contains(document.activeElement);
+ control.click();
+ if (thumbnailFocused) filmstrip.children[index].focus();
+});
+const galleryDisc = document.querySelector('.gallery-disc');
+const orbitVideo = document.querySelector('#hero-orbit-video');
+const orbitToggle = document.querySelector('#hero-orbit-toggle');
+const motionPreference = matchMedia('(prefers-reduced-motion: reduce)');
+const galleryList = document.querySelector('.hero-gallery');
+const heroGalleryHeading = document.querySelector('#hero-gallery-heading');
+const categories = Object.keys(credits);
+const sliceButtons = [];
+
+function sliceOutline(index, frame) {
+ const heading = Math.PI * 2 * (index / categories.length - frame / 256);
+ const span = Math.PI * 2 / categories.length - .15;
+ const project = (angle, radius) => {
+  const x = 50 + 100 * radius * Math.cos(angle) / 4.44;
+  const y = 50 - 100 * Math.SQRT1_2 * (radius * Math.sin(angle) + .095) / 4.44;
+  return x.toFixed(2) + '% ' + y.toFixed(2) + '%';
+ };
+ const angles = Array.from({length: 17}, (_, step) => heading + (step / 16 - .5) * span);
+ const outer = angles.map(angle => project(angle, 1.90));
+ const inner = angles.reverse().map(angle => project(angle, .86));
+ return 'polygon(' + [...outer, ...inner].join(', ') + ')';
+}
+
+let currentFrame = -1;
+
+// WebKit can play VP9 without compositing its alpha. Decode a separate matte
+// alongside the color in one H.264 frame so both layers stay in sync.
+const webKitOrbit = /AppleWebKit/.test(navigator.userAgent) &&
+ (!/Chrome|Chromium|Edg|OPR/.test(navigator.userAgent) || /iPhone|iPad|iPod/.test(navigator.userAgent));
+const drawOrbitMatte = webKitOrbit ? setupOrbitMatte() : null;
+if (webKitOrbit && !drawOrbitMatte) {
+ orbitVideo.removeAttribute('preload');
+ orbitVideo.replaceChildren();
+ orbitVideo.load();
+ orbitToggle.hidden = true;
+}
+
+function setupOrbitMatte() {
+ const canvas = document.createElement('canvas');
+ const gl = canvas.getContext('webgl', {alpha:true, preserveDrawingBuffer:true});
+ if (!gl) return null;
+
+ const program = gl.createProgram();
+ for (const [type, source] of [
+  [gl.VERTEX_SHADER, `
+   attribute vec2 position;
+   varying vec2 uv;
+   void main() {
+    gl_Position = vec4(position, 0., 1.);
+    uv = vec2(position.x + 1., 1. - position.y) * .5;
+   }`],
+  [gl.FRAGMENT_SHADER, `
+   precision mediump float;
+   uniform sampler2D frame;
+   varying vec2 uv;
+   void main() {
+    vec2 colorUV = vec2(uv.x * .5, uv.y);
+    vec3 color = texture2D(frame, colorUV).rgb;
+    float alpha = texture2D(frame, colorUV + vec2(.5, 0.)).r;
+    gl_FragColor = vec4(color * alpha, alpha);
+   }`]
+ ]) {
+  const shader = gl.createShader(type);
+  gl.shaderSource(shader, source);
+  gl.compileShader(shader);
+  gl.attachShader(program, shader);
+  gl.deleteShader(shader);
+ }
+ gl.linkProgram(program);
+ if (!gl.getProgramParameter(program, gl.LINK_STATUS)) return null;
+
+ gl.useProgram(program);
+ const vertices = gl.createBuffer();
+ gl.bindBuffer(gl.ARRAY_BUFFER, vertices);
+ gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 1,-1, -1,1, 1,1]), gl.STATIC_DRAW);
+ const position = gl.getAttribLocation(program, 'position');
+ gl.enableVertexAttribArray(position);
+ gl.vertexAttribPointer(position, 2, gl.FLOAT, false, 0, 0);
+ const texture = gl.createTexture();
+ gl.bindTexture(gl.TEXTURE_2D, texture);
+ gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+ gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+ gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+ gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+
+ const poster = new Image();
+ poster.alt = '';
+ poster.className = canvas.className = 'orbit-matte';
+ poster.src = orbitVideo.poster;
+ canvas.setAttribute('aria-hidden', 'true');
+ canvas.hidden = true;
+ orbitVideo.after(poster, canvas);
+ orbitVideo.classList.add('orbit-decoder');
+ orbitVideo.crossOrigin = 'anonymous';
+ orbitVideo.src = orbitVideo.dataset.matteSrc;
+
+ let failed = false;
+ function showPoster() {
+  failed = true;
+  orbitVideo.pause();
+  canvas.hidden = true;
+  poster.hidden = false;
+  orbitToggle.hidden = true;
+  placeSliceTargets(0);
+ }
+ orbitVideo.addEventListener('error', showPoster);
+ canvas.addEventListener('webglcontextlost', showPoster);
+
+ return () => {
+  if (failed || orbitVideo.readyState < 2) return false;
+  const width = orbitVideo.videoWidth / 2;
+  const height = orbitVideo.videoHeight;
+  if (canvas.width !== width || canvas.height !== height) {
+   canvas.width = width;
+   canvas.height = height;
+   gl.viewport(0, 0, width, height);
+  }
+  try {
+   gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, orbitVideo);
+  } catch {
+   showPoster();
+   return false;
+  }
+  gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+  canvas.hidden = false;
+  poster.hidden = true;
+  return true;
+ };
+}
+
+function placeSliceTargets(time) {
+ const frame = Math.floor(time * 16 + .001) % 256;
+ if (frame === currentFrame) return;
+ currentFrame = frame;
+ for (const [index, button] of sliceButtons.entries()) {
+  button.style.clipPath = sliceOutline(index, frame);
+ }
+}
+
+function updateOrbitFrame(time) {
+ if (!webKitOrbit || drawOrbitMatte?.()) placeSliceTargets(time);
+}
+function followOrbitFrame(_, frame) {
+ updateOrbitFrame(frame.mediaTime);
+ orbitVideo.requestVideoFrameCallback(followOrbitFrame);
+}
+if ('requestVideoFrameCallback' in orbitVideo) {
+ orbitVideo.requestVideoFrameCallback(followOrbitFrame);
+} else if (drawOrbitMatte) {
+ function followLegacyOrbit() {
+  updateOrbitFrame(orbitVideo.currentTime);
+  if (!orbitVideo.paused) requestAnimationFrame(followLegacyOrbit);
+ }
+ orbitVideo.addEventListener('play', followLegacyOrbit);
+} else {
+ orbitVideo.addEventListener('timeupdate', () => updateOrbitFrame(orbitVideo.currentTime));
+}
+orbitVideo.addEventListener('loadeddata', () => updateOrbitFrame(orbitVideo.currentTime));
+orbitVideo.addEventListener('seeked', () => updateOrbitFrame(orbitVideo.currentTime));
+
+let wantsMotion = !motionPreference.matches;
+let sliceHovered = false;
+let sliceFocused = false;
+function updateOrbitPlayback() {
+ if (webKitOrbit && orbitToggle.hidden) return;
+ const play = wantsMotion && !sliceHovered && !sliceFocused && !gallery.open;
+ if (play && orbitVideo.paused) {
+  orbitVideo.play().catch(() => {
+   wantsMotion = false;
+   orbitToggle.textContent = 'Play rotation';
+  });
+ } else if (!play && !orbitVideo.paused) {
+  orbitVideo.pause();
+ }
+ orbitToggle.textContent = wantsMotion ? 'Pause rotation' : 'Play rotation';
+}
+orbitToggle.addEventListener('click', () => {
+ wantsMotion = !wantsMotion;
+ updateOrbitPlayback();
+});
+motionPreference.addEventListener('change', () => {
+ wantsMotion = !motionPreference.matches;
+ updateOrbitPlayback();
+});
+gallery.addEventListener('close', updateOrbitPlayback);
+
+function selectGalleryCategory(category) {
+ const active = categories.indexOf(category);
+ for (const [index, button] of sliceButtons.entries()) {
+  button.setAttribute('aria-pressed', String(index === active));
+ }
+ galleryList.replaceChildren();
+ heroGalleryHeading.textContent = category + ' galleries';
+ const available = projects.filter(project => project.category === category);
+ for (const project of available) {
+  const item = document.createElement('li');
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'button';
+  const thumbnail = document.createElement('img');
+  thumbnail.className = 'hero-gallery-thumb';
+  thumbnail.src = entrySource(projectCover(project), '300w');
+  thumbnail.alt = '';
+  thumbnail.loading = 'lazy';
+  thumbnail.width = 52;
+  thumbnail.height = 32;
+  const title = document.createElement('span');
+  title.textContent = project.title;
+  button.append(thumbnail, title);
+  button.addEventListener('click', () => openProject(project.id));
+  item.append(button);
+  galleryList.append(item);
+ }
+ for (const title of credits[category].split('|')) {
+  if (available.some(project => project.match.some(name => title === name || title.startsWith(name + ',') || title.startsWith(name + ' (') || (project.id === 'battlestar' && title.startsWith('Battlestar Galactica'))))) continue;
+  const item = document.createElement('li');
+  const name = document.createElement('span');
+  const status = document.createElement('small');
+  item.className = 'gallery-placeholder';
+  name.textContent = title;
+  status.textContent = 'Gallery pending';
+  item.append(name, status);
+  galleryList.append(item);
+ }
+ galleryList.scrollTop = 0;
+}
+
+for (const category of categories) {
+ const wedge = document.createElement('button');
+ wedge.type = 'button';
+ wedge.className = 'disc-slice';
+ wedge.setAttribute('aria-label', category);
+ wedge.addEventListener('click', () => selectGalleryCategory(category));
+ wedge.addEventListener('pointerenter', event => {
+  if (event.pointerType !== 'mouse') return;
+  sliceHovered = true;
+  updateOrbitPlayback();
+ });
+ wedge.addEventListener('pointerleave', () => {
+  sliceHovered = false;
+  updateOrbitPlayback();
+ });
+ wedge.addEventListener('focus', () => {
+  sliceFocused = wedge.matches(':focus-visible');
+  updateOrbitPlayback();
+ });
+ wedge.addEventListener('blur', () => {
+  sliceFocused = false;
+  updateOrbitPlayback();
+ });
+ sliceButtons.push(wedge);
+ galleryDisc.append(wedge);
+}
+const orbShield = document.createElement('span');
+orbShield.className = 'disc-center-shield';
+orbShield.setAttribute('aria-hidden', 'true');
+galleryDisc.append(orbShield);
+placeSliceTargets(0);
+updateOrbitPlayback();
+selectGalleryCategory('Television');
+
+const creditList = document.querySelector('#credit-list');
+const creditSearch = document.querySelector('#credit-search');
+for (const [category,titles] of Object.entries(credits)) {
+ const group = document.createElement('details');
+ group.className = 'credit-group';
+ const summary = document.createElement('summary');
+ summary.textContent = category;
+ const projectTitles = titles.split('|');
+ const count = document.createElement('span');
+ count.className = 'credit-count';
+ count.textContent = projectTitles.length + (projectTitles.length === 1 ? ' project' : ' projects');
+ summary.append(count);
+ const list = document.createElement('ul');
+ for (const title of projectTitles) {
+  const item = document.createElement('li');
+  item.textContent = title;
+  list.append(item);
+ }
+ group.append(summary,list);
+ creditList.append(group);
+}
+creditSearch.addEventListener('input', event => {
+ const query = event.target.value.trim().toLowerCase();
+ let matches = 0;
+ for (const group of creditList.children) {
+  const categoryMatches = group.querySelector('summary').firstChild.textContent.toLowerCase().includes(query);
+  const items = Array.from(group.querySelectorAll('li'));
+  for (const item of items) item.hidden = !categoryMatches && !item.textContent.toLowerCase().includes(query);
+  group.hidden = items.every(item => item.hidden);
+  group.open = Boolean(query) && !group.hidden;
+  matches += Number(!group.hidden);
+ }
+ document.querySelector('#no-credits').hidden = matches > 0;
+});
+</script>
+</body>
+</html>
